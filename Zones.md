@@ -5,7 +5,7 @@ Zones are added to scenes and define how and where the zone influences the scene
 * Title - give the zone a title that helps you identify it. The title, along with the trigger name, will display on hover over zone buttons that are displayed in the scene navigation.
 * Type - assign the zone to a zone type. The zone type drives the effects that occur in the zone.
 * Dimensions - set the start and end pixel locations of the zone within the map. All grid points within the boundaries defined are considered part of the zone. Use the picker button to assist in selecting the zone dimensions.
-* Bleed - check this box if you want zone types with areas greater than 1 x 1 to exceed the dimensions of the zones. Otherwise, the zone type effects will be restricted to invoking fully within the zone boundaries. See the 'Locations Outside of Zone Boundary' section below for more information regarding how bleed impacts zone effects and targetting.
+* Bleed - check this box if you want zone types with areas greater than 1 x 1 to exceed the dimensions of the zone when it comes to selecting the location of zone effects. Otherwise, the zone type effects will be constrained to invoke fully within the zone boundaries. If NOT enabled, for each unit above one that the zone type area extends, the possible number of grid rows or columns that can be selected is reduced by 1. Given that, when bleed is enabled, each grid unit has an equal likelihood chance of being targeted when a zone triggers, not enabling the bleed for zone type areas > 1 will result in squares closer to the center having a higher likelihood of being included in the target area. To illustrate this, think of a chess board where you are placing a post-it note and where the note cannot exceed the edges of the board. Those squares that are located in the corners of the board have only 1 position where the post-it note can cover them, while those closer to the center may be covered with multiple note positions. See the 'Locations Outside of Zone Boundary' section below for more information regarding how bleed impacts zone effects and targeting.
 * Trigger - see [Triggers](../Triggers)
 * Randomize - see [Triggers](../Triggers)
 * Likelihood - see [Triggers](../Triggers)
@@ -20,3 +20,9 @@ Zones are added to scenes and define how and where the zone influences the scene
 * Always Hits a Token - if enabled, confines the randomness of zone effects so that each time the zone triggers it will always select a location that has at least one token in it.
 * Flavor - if text is entered here, it will output to chat message when the zone is triggered.
 * Active - use this to enabled or disable a zone. Only active zones can trigger. For non-manually triggered zones, this can also be toggled from the scene navigation.
+
+### Locations Outside of Zone Boundary
+In some cases a zone may target a location outside of the defined boundary dimensions. This can occur if:
+1. the GM chooses the location of the zone effects on trigger.
+2. the zone bleed is activated and the zone type has an area greater than 1 grid unit wide by 1 grid unit high.
+When this occurs, all effects will generate as normal in that location, however, any effects that target a token will only target those tokens that are located within the zone boundaries.
