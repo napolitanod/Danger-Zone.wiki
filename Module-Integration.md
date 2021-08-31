@@ -1,4 +1,3 @@
-## Module Integration
 Danger Zone integrates with a series of other Foundary modules in order to provide enhanced effects and token targetting. Below is a list of the module integrations. It is not required to have these modules installed in order for Danger Zone to work. Module-specific settings will not appear in the applicable forms and will not invoke unless that module is installed and active in the world.
 
 ### Advanced Macros
