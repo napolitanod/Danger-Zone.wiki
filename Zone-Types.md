@@ -20,7 +20,7 @@ Choose a macro to execute at the time the zone type is triggered. See module int
 Plays the audio file at the set volume when the zone type is triggered. Include a delay to pause the audio file play from initiating for the given amount of milliseconds.
 
 ### Lasting Effect
-This creates a tile on the scene in the targeted area. In order to generate, you must include a file. If the file is an animation, set the loop option in order to play it in loop or not. 
+This creates a tile on the scene in the targeted area. In order to generate, you must include a video or image file. If the file is an animation, set the loop option in order to play it in loop or not. 
 
 By default the tile will be the same size as the zone type dimensions and will be positioned at the center of the target area. Use scale to apply a decimal modifier to increase or decrease the tile size. The delay pauses the creation of the tile for a given amount of milliseconds.
 
