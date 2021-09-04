@@ -3,8 +3,7 @@ This zone is located within the hallway of a temple which, unfortunate for our h
 <img src="https://napolitanofoundryvtt.s3.us-west-2.amazonaws.com/module-examples/danger-zone/crumbling+ceiling+gif.gif">
 
 ## Form Configuration
-<img src="https://napolitanofoundryvtt.s3.us-west-2.amazonaws.com/module-examples/danger-zone/Crumbling+Ceiling+1.JPG" height = "500px">
-<img src="https://napolitanofoundryvtt.s3.us-west-2.amazonaws.com/module-examples/danger-zone/Crumbling+Ceiling+2.JPG" height = "100px">
+
 
 ## Assets Used
 * JB2A Patreon falling rocks webm: FallingRocks01Top_01_Regular_Sandstone_05x05ft_600x600.webm
