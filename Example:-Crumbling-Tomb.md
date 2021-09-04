@@ -1,6 +1,5 @@
 This zone is located within the hallway of a temple which, unfortunate for our heroes, happens to be crumbling. The zone is set to trigger on turn end with a 100% likelihood. The zone type linked to it generates a falling rock effect and shakes the scene. A macro can easily be added to perform some damage or other effects to the targeted tokens.
 
-<img src="https://napolitanofoundryvtt.s3.us-west-2.amazonaws.com/module-examples/danger-zone/crumbling+ceiling+gif.gif">
 
 ## Form Configuration
 
