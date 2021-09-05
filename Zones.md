@@ -16,6 +16,8 @@ Zones are added to scenes and define how and where the zone influences the scene
    * Clear Effects Of This Zone - same as above, but only for lasting effects previously created by this zone.
    * Clear All Lasting Effects - clears all lasting effects.
 * Choose Location - if enabled, location will not be chosen randomly in the zone when the zone triggers. Instead, the GM will be prompted to choose the location. See the section below on 'Locations Outside of Zone Boundary'
+* Disposition - limit the tokens that can be targeted by this zone to a friendly, neutral or hostile.
+* Actor - limit the tokens that can be targeted by this zone to those represented by the selected actor.
 * Target All Tokens in Targeted Area - if enabled, all tokens in the area targeted when the zone triggers will be considered targets of applicable effects. Otherwise only one token is selected at random.
 * Always Hits a Token - if enabled, confines the randomness of zone effects so that each time the zone triggers it will always select a location that has at least one token in it.
 * Flavor - if text is entered here, it will output to chat message when the zone is triggered.
