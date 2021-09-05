@@ -10,6 +10,7 @@ This zone is located within the hallway of a temple which, unfortunate for our h
 ## Assets Used
 * JB2A Patreon falling rocks webm: FallingRocks01Top_01_Regular_Sandstone_05x05ft_600x600.webm
 * Game-icons.net: falling-rocks.svg
+* Party of Two: Map
 
 ## Module Integration
 * Kandashi's Fluid Canvas (for the quake effect)
