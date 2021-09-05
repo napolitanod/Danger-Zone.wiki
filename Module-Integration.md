@@ -25,6 +25,7 @@ If sequencer is installed, you have access to add temporary effects to the zone 
 * Scale: increases or decreases the scale of the animation from that file's default (in decimal multiplier form with 1.0 being the file's default size).
 * Repeats: uses the sequencer .repeats() method in order to generate the animation an additional number of times (as a count of repeats).
 * Duration: uses the sequencer .duration() method in order to cap the duration of the animation and end it (in milliseconds).
+* Delay: pause the execution of this sequencer effect for the given amount of milliseconds.
 
 #### Teleport
 * Embed the teleport action into the lasting effect's tile. The location teleported to will be a second random location within the zone. Options provided follow this module's definitions for this action type with the following additions:
