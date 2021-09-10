@@ -1,6 +1,8 @@
-This zone is located within a blighted glade which, unfortunate for our heroes, happens to heal any token in the zone which is a grass blight. The zone is set to trigger manually with a 100% likelihood, so I can trigger whenever I want from the scene navbar. The danger linked to the generates a video healing effect. I've added a macro that intakes the result of the triggered danger zone and which applies healing, using a MidiQol api, on all of the tokens targeted by the danger zone.
+This zone is located within a blighted glade which, unfortunate for our heroes, happens to heal any token in the zone which is a grass blight. The zone is set to trigger manually with a 93% likelihood, so I can trigger whenever I want from the scene navbar. The danger linked to the zone generates a video healing effect across the entire zone (the danger's width & height matches the zone's and bleed is set to unchecked). I've added a macro that intakes the result of the triggered danger zone and which applies healing, using a MidiQol api, on all of the tokens targeted by the danger zone.
 
-Note that this also shows the zone and danger depth in action. The zone targets only those tokens at elevation 0 that are glass blights. The danger's depth is similarly at 1 unit, so the grass blight on the scene that is at elevation 2 is not targeted. Thematically, their roots are not in the soil.
+Note that this also shows the zone and danger depth in action. The zone targets only those tokens at elevation 0 that are glass blights. The danger's depth is similarly set to 1 unit, so the grass blight on the scene that is at elevation 2 is not targeted. Thematically, their roots are not in the soil.
+
+Also shown here is the GM whispered message during zone execution, which passes some zone workflow data back to the gm. This can be optionally toggled on within the Danger Zone configuration.
 
 ![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/glade2.gif)
 
