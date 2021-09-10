@@ -1,6 +1,6 @@
-### [Macros Arguments](../Macros-Arguments)
-### [Module Integration](../Module-Integration)
-### [Triggers](../Triggers)
+### [Macros Arguments](../wiki/Macros-Arguments)
+### [Module Integration](../wiki/Module-Integration)
+### [Triggers](../wiki/Triggers)
 ### [Dangers](../wiki/Dangers)
-### [Zones](../Zones)
+### [Zones](../wiki/Zones)
 
