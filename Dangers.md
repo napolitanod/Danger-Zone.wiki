@@ -8,7 +8,7 @@ Name your danger. This name will show throughout Foundry whenever a list of dang
 Provide the icon for the danger. This icon will show in danger lists and in buttons that trigger this danger. It is recommended to choose an icon that is square in dimension.
 
 ### Dimensions
-Set the width and Height of the danger effects. This defines the count of grid units horizontally and vertically as well as the depth in z/elevation units on the scene canvas that will be targeted when this danger is triggered (note that the zones on the scenes will dictate where this danger is placed within the zone). If a danger's dimensions exceed a zone's dimensions then no lasting effects will be added and no tokens targeted. Note, a depth of 0 indicates a danger of infinite depth.
+Set the width and Height of the danger effects. This defines the count of grid units horizontally and vertically as well as the depth in z/elevation units on the scene canvas that will be targeted when this danger is triggered (note that the zones on the scenes will dictate where this danger is placed within the zone). If a danger's dimensions exceed a zone's dimensions then no lasting effects will be added and no tokens targeted. Note, a depth of 0 indicates a danger of depth that equals the zone's depth and, if the zone has infinite depth, the danger's depth is ignored.
 
 ### Apply Active Effect to Target
 Add an active effect that will be transferred to any token targeted by this danger. This button will launch the core's active effect form. Or use the trash to clear that effect from this danger.
