@@ -15,7 +15,7 @@ If installed, most of the effects available within Kandashi's Fluid Canvas are m
 * Delay: pause the fluid canvas effect from triggering after the zone triggers for the entered amount of milliseconds.
 
 ### Levels
-If levels is installed, lasting effects with a depth that is not 0 will generate with a bottom and top at elevation to the danger's depth.
+If levels is installed, lasting effects and ambient lighting with a depth that is not 0 will generate with a bottom and top at elevation to the danger's depth.
 
 ### Monk's Active Tiles
 ![image](https://user-images.githubusercontent.com/22696153/131545430-00864295-b4e9-48c4-a4af-a7e51db301e1.png)
