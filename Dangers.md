@@ -19,6 +19,9 @@ Choose a macro to execute at the time the danger is triggered. See module integr
 ### Audio
 Plays the audio file at the set volume when the danger is triggered. Include a delay to pause the audio file play from initiating for the given amount of milliseconds.
 
+### Ambient Local Light
+Adds a local ambient light to the center of the targeted area. In order to generate you must specify a dim or bright light radius. If a lasting effect is generated also, then this light will be placed immediately after that tile is created.
+
 ### Lasting Effect
 This creates a tile on the scene in the targeted area. In order to generate, you must include a video or image file. If the file is an animation, set the loop option in order to play it in loop or not. 
 
