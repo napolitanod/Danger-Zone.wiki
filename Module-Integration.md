@@ -24,9 +24,6 @@ In the event that the zone type creates a lasting effect, if installed, Monk's A
 #### Macros
 * Add the selected macro to the lasting effect's tile actions. Other options provided here follow this module's definitions for this action type.
 
-#### Tagger
-* Tagger expands the amount of objects that you can use to block portions of a zone. If you add your Block Zone Tag (from Danger Zone settings) as a tag, Danger Zone will exclude the area of the object from the zone. Supported objects include drawings, tiles, walls, lights (using the radius of light) and tokens. This means you can do things like make standing in the light protect tokens from the dangers of the zone or protect the big bad boss person from being targeted by a danger in the zone.
-
 #### Teleport
 * Embed the teleport action into the lasting effect's tile. The location teleported to will be a second random location within the zone. Options provided follow this module's definitions for this action type with the following additions:
      * Twin: Creates a second tile at the teleport location that carries the same lasting effect settings as the first, but with a teleport location that points back to the first lasting effect. In  other words, the two new tiles will be paired and will teleport between each other.
@@ -39,6 +36,9 @@ If sequencer is installed, you have access to add temporary effects to the zone 
 * Repeats: uses the sequencer .repeats() method in order to generate the animation an additional number of times (as a count of repeats).
 * Duration: uses the sequencer .duration() method in order to cap the duration of the animation and end it (in milliseconds).
 * Delay: pause the execution of this sequencer effect for the given amount of milliseconds.
+
+### Tagger
+* Tagger expands the amount of objects that you can use to block portions of a zone. If you add your Block Zone Tag (from Danger Zone settings) as a tag, Danger Zone will exclude the area of the object from the zone. Supported objects include drawings, tiles, walls, lights (using the radius of light) and tokens. This means you can do things like make standing in the light protect tokens from the dangers of the zone or protect the big bad boss person from being targeted by a danger in the zone.
 
 ### Token Says
 ![image](https://user-images.githubusercontent.com/22696153/131543713-193c3cd2-9283-4dd5-85cd-86e1f67c87c4.png)
