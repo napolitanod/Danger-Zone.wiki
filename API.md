@@ -30,6 +30,7 @@ deactivates the given zone on the scene
 * @param {string} sceneId - the scene id
 
 ## addHighlightZone(zoneName, sceneId, identifier)
+ASYNC
 Adds the highlight of the zone to the given scene within the highlight layer
 
 * @param {string} zoneName - the zone's title
