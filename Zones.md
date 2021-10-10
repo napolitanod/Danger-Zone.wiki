@@ -28,3 +28,8 @@ In some cases a zone may target a location outside of the defined boundary dimen
 1. the GM chooses the location of the zone effects on trigger.
 2. the zone bleed is activated and the zone type has an area greater than 1 grid unit wide by 1 grid unit high.
 When this occurs, all effects will generate as normal in that location, however, any effects that target a token will only target those tokens that are located within the zone boundaries.
+
+### Excluding Locations Inside of Zone Boundary
+Though the initial zone boundary is rectangular, you may exclude portions of the zone interior, such as walls or areas that are not under the effect of any dangers. There are 2 ways to do this:
+1. Create a drawing in the area that you wish to block and add your 'Block Zone Tag' (from the Danger Zone settings) as that drawing's text label (text can be set to translucent). Note that the full rectangular boundary of the drawing will be used. Irregular drawings are not supported.
+2. Install Tagger module and tag objects in the zone. Objects tagged in such a way will exclude that area from the zone. If lights are tagged, the light's radius is excluded. If tokens are tagged, then the excluded area follows the token. Each segment of a wall must be tagged if you wish to exclude that area where the wall is located.
