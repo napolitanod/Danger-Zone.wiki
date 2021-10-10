@@ -1,1 +1,1 @@
-Welcome to the Danger-Zone wiki!
+See the side menu on the right for links to Wiki pages.
