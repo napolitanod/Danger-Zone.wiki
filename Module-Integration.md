@@ -24,6 +24,9 @@ In the event that the zone type creates a lasting effect, if installed, Monk's A
 #### Macros
 * Add the selected macro to the lasting effect's tile actions. Other options provided here follow this module's definitions for this action type.
 
+#### Tagger
+* Tagger expands the amount of objects that you can use to block portions of a zone. If you add your Block Zone Tag (from Danger Zone settings) as a tag, Danger Zone will exclude the area of the object from the zone. Supported objects include drawings, tiles, walls, lights (using the radius of light) and tokens. This means you can do things like make standing in the light protect tokens from the dangers of the zone or protect the big bad boss person from being targeted by a danger in the zone.
+
 #### Teleport
 * Embed the teleport action into the lasting effect's tile. The location teleported to will be a second random location within the zone. Options provided follow this module's definitions for this action type with the following additions:
      * Twin: Creates a second tile at the teleport location that carries the same lasting effect settings as the first, but with a teleport location that points back to the first lasting effect. In  other words, the two new tiles will be paired and will teleport between each other.
