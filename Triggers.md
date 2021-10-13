@@ -9,8 +9,8 @@ Each zone has a trigger defined.
 * Manual: a manual trigger condition is met when you manually click the zone's trigger button in the top navigation of the scene.
 * Combat Start: triggers when combat is initiated on the scene.
 * Combat End: triggers when combat is ended on the scene.
-* Initiative Count (Ties Lose): triggers when the combat passes this count in the initiative. This trigger will execute before any combatant with initiative less than the defined count on the zone and after any combatant with an initiative greater than or equal to that (decimals in combatant initiative are ignored).
-* Initiative Count (Ties Win): triggers when the combat reaches this count in the initiative. This trigger will execute before any combatant with initiative less than or equal to the defined count on the zone and after any combatant with an initiative greater than that (decimals in combatant initiative are ignored).
+* Initiative Count (Ties Lose): triggers when the combat passes this count in the initiative (as defined using the Count input beside the trigger dropdown in the zone form). This trigger will execute before any combatant with initiative less than the defined count on the zone and after any combatant with an initiative greater than or equal to that (decimals in combatant initiative are ignored).
+* Initiative Count (Ties Win): triggers when the combat reaches this count in the initiative (as defined using the Count input beside the trigger dropdown in the zone form). This trigger will execute before any combatant with initiative less than or equal to the defined count on the zone and after any combatant with an initiative greater than that (decimals in combatant initiative are ignored).
 * Round Start: triggers with the start of each round, defined by entering a round that has a number greater than the previous round.
 * Round End: similar to round start, but does not trigger on round 1 end will trigger before any round start triggers when the round changes.
 * Turn Start: triggers with the start of each turn, defined by entering a turn that has a turn or round number greater than the previous turn or round number.
