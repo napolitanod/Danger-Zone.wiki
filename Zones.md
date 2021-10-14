@@ -6,21 +6,26 @@ Zones are added to scenes and define how and where the zone influences the scene
 * Type - assign the zone to a zone type. The zone type drives the effects that occur in the zone.
 * Dimensions - set the start and end pixel locations of the zone within the map. All grid points within the boundaries defined are considered part of the zone. Use the picker button to assist in selecting the zone dimensions. Also set the bottom and top range for depth. If bottom and top are the same (e.g. if both are set to 0) then the depth is infinite.
 * Bleed - check this box if you want zone types with areas greater than 1 x 1 to exceed the dimensions of the zone when it comes to selecting the location of zone effects. Otherwise, the zone type effects will be constrained to invoke fully within the zone boundaries. If NOT enabled, for each unit above one that the zone type area extends, the possible number of grid rows or columns that can be selected is reduced by 1. Given that, when bleed is enabled, each grid unit has an equal likelihood chance of being targeted when a zone triggers, not enabling the bleed for zone type areas > 1 will result in squares closer to the center having a higher likelihood of being included in the target area. To illustrate this, think of a chess board where you are placing a post-it note and where the note cannot exceed the edges of the board. Those squares that are located in the corners of the board have only 1 position where the post-it note can cover them, while those closer to the center may be covered with multiple note positions. See the 'Locations Outside of Zone Boundary' section below for more information regarding how bleed impacts zone effects and targeting.
+
 * Trigger - see [Triggers](../Triggers)
 * Randomize - see [Triggers](../Triggers)
+* Loop Count - set the number of times the zone will execute a danger when it is triggered.
 * Likelihood - see [Triggers](../Triggers)
-* Replace Lasting Effect - when this zone triggers, determine what it does with existing Danger Zone lasting effects (i.e. tiles).
+* Choose Location - if enabled, location will not be chosen randomly in the zone when the zone triggers. Instead, the GM will be prompted to choose the location. See the section below on 'Locations Outside of Zone Boundary'
+
+* Disposition - limit the tokens that can be targeted by this zone to a friendly, neutral or hostile.
+* Actor - limit the tokens that can be targeted by this zone to those represented by the selected actor.
+* Target All Tokens in Targeted Area - if enabled, all tokens in the area targeted when the zone triggers will be considered targets of applicable effects. Otherwise only one token is selected at random.
+* Always Hits a Token - if enabled, confines the randomness of zone effects so that each time the zone triggers it will always select a location that has at least one token in it.
+
+* Replace Lasting Effect - when this zone triggers, determine what it does with existing Danger Zone lasting effects (i.e. tiles). This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
    * Retain Existing Effects - all lasting effects are retained
    * Clear Effects With This Trigger - lasting effects that were created by a zone that has a trigger that matches this zone's trigger will be deleted.
    * Clear Effects With This Zone Type - same as above but for zone types that match this zone's zone type.
    * Clear Effects Of This Zone - same as above, but only for lasting effects previously created by this zone.
    * Clear All Lasting Effects - clears all lasting effects.
-* Choose Location - if enabled, location will not be chosen randomly in the zone when the zone triggers. Instead, the GM will be prompted to choose the location. See the section below on 'Locations Outside of Zone Boundary'
-* Disposition - limit the tokens that can be targeted by this zone to a friendly, neutral or hostile.
-* Actor - limit the tokens that can be targeted by this zone to those represented by the selected actor.
-* Target All Tokens in Targeted Area - if enabled, all tokens in the area targeted when the zone triggers will be considered targets of applicable effects. Otherwise only one token is selected at random.
-* Always Hits a Token - if enabled, confines the randomness of zone effects so that each time the zone triggers it will always select a location that has at least one token in it.
-* Flavor - if text is entered here, it will output to chat message when the zone is triggered.
+* Replace Ambient Light - similar to 'Replace Lasting Effect', but for the ambient lighting.
+* Flavor - if text is entered here, it will output to chat message when the zone is triggered.  This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
 * Active - use this to enabled or disable a zone. Only active zones can trigger. For non-manually triggered zones, this can also be toggled from the scene navigation.
 
 ### Locations Outside of Zone Boundary
