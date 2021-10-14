@@ -1,12 +1,17 @@
 The following methods are available on the api either on dangerZone or game.modules.get('danger-zone').api 
 
-## triggerZone (zoneName, sceneId, restrictToActive = false)
+## triggerZone (zoneName, sceneId, options = {})
 ASYNC
 triggers the given zone on the given scene
 
 * @param {string} zoneName - the zone's title
 * @param {string} sceneId - the scene id
-* @param {boolean} restrictToActive - optional boolean that can be used to restrict the zone trigger only if the zone is active (otherwise zone will trigger regardless)
+* @param {object} options - optional object with configuration data as follows
+  > e.g. {activeOnly: true, location: {x:2090, y:1090 , z:8}
+  >
+  > activeOnly {boolean} - if set to true, the zone won't trigger if it is not active
+  >
+  > location {object} {x:,y:,z:} - bypasses zone targeting. Provide x,y pixel and z elevation for danger to target
 
 ## toggleZone (zoneName, sceneId)
 ASYNC
