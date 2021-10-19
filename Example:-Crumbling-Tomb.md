@@ -4,7 +4,7 @@ This zone is located within the hallway of a temple which, unfortunate for our h
 ![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/crumbling%20ceiling%20gif.gif)
 
 ## Form Configuration
-![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/Crumbling%20Ceiling%201.JPG)
+![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/Crumbling%20Ceiling%201.jpg)
 ![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/Crumbling%20Ceiling%202.JPG)
 
 ## Assets Used
