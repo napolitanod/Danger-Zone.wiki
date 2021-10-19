@@ -8,4 +8,5 @@
 
 ### Examples
 #### [Crumbling Tomb](../wiki/Example:-Crumbling-Tomb)
-#### [Healing Glade](../wiki/Example:-Healing-Glade)
+#### [Healing Glade - with healing](../wiki/Example:-Healing-Glade)
+#### [Moonbeam - with damage and save](../wiki/Example:-Moonbeam)
