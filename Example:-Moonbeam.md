@@ -20,8 +20,11 @@ Also shown here is the optional location of zone triggers adjacent to the macro 
 
 ## Macro
 let tokens = args[0].targets, saved = [], failed = [];
+
 if(!tokens?.length) {return}
-let damageRoll = new Roll(`2d10`).evaluate({async:false})
+
+let damageRoll = new Roll(\`2d10\`).evaluate({async:false})
+
 for(let token of tokens){
   let save = await token.actor.rollAbilitySave("con")
   if(save.total <= 8) {failed.push(token)}
@@ -29,11 +32,13 @@ for(let token of tokens){
 }
 
 let hf = Math.floor(damageRoll.total/2); 
-let halfDamage = new Roll(`${hf}`).evaluate({async:false})
+
+let halfDamage = new Roll(\`${hf}\`).evaluate({async:false})
 
 if(failed.length){
-   new MidiQOL.DamageOnlyWorkflow(null, null, damageRoll.total, "radiant", failed, damageRoll, {flavor: `Struck by moon beam for ` + damageRoll.result +` radiant damage`})
+   new MidiQOL.DamageOnlyWorkflow(null, null, damageRoll.total, "radiant", failed, damageRoll, {flavor: 'Struck by moon beam for ' + damageRoll.result +' radiant damage'})
 }
+
 if(saved.length){
-    new MidiQOL.DamageOnlyWorkflow(null, null, halfDamage.total, "radiant", saved, halfDamage , {flavor: `Struck by moon beam for ` + halfDamage.total +` radiant damage`})
+    new MidiQOL.DamageOnlyWorkflow(null, null, halfDamage.total, "radiant", saved, halfDamage , {flavor: 'Struck by moon beam for ' + halfDamage.total +' radiant damage'})
 }
