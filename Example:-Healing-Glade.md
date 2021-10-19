@@ -22,6 +22,6 @@ Also shown here is the GM whispered message during zone execution, which passes 
 
 ## Macro
 let tokens = args[0].targets;
-let damageRoll = new Roll(`2d4`).roll();
-new MidiQOL.DamageOnlyWorkflow(null, null, damageRoll.total, "healing", tokens, damageRoll, {flavor: `Grass blights with their roots in the ground are healed ` + damageRoll.result +` hp`})
+let damageRoll = new Roll(\`2d4\`).roll();
+new MidiQOL.DamageOnlyWorkflow(null, null, damageRoll.total, "healing", tokens, damageRoll, {flavor: 'Grass blights with their roots in the ground are healed ' + damageRoll.result +' hp'})
 
