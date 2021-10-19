@@ -7,7 +7,7 @@ Also shown here is the GM whispered message during zone execution, which passes 
 ![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/glade2.gif)
 
 ## Form Configuration
-![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/HealingGladeConfig.JPG)
+![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/HealingGladeConfig.jpg)
 
 ## Assets Used
 * JB2A Patreon webm: HealingAbility_02_Regular_GreenOrange_Loop_600x600.webm
