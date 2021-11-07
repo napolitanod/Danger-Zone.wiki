@@ -37,6 +37,14 @@ If sequencer is installed, you have access to add temporary effects to the zone 
 * Duration: uses the sequencer .duration() method in order to cap the duration of the animation and end it (in milliseconds).
 * Delay: pause the execution of this sequencer effect for the given amount of milliseconds.
 
+![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/tokeneffects.JPG)
+#### Token Effects (Sequencer)
+Sequencer also enables effects that evoke on the token itself. These move with the token and can either persist or fade after the specified duration.
+* File: the given file to play. See other available modules, such as JB2A, for ready available animations to use. The token effect will not generate unless this is populated.
+* Scale: increases or decreases the scale of the animation from that file's default (in decimal multiplier form with 1.0 being the file's default size).
+* Duration: uses the sequencer .duration() method in order to cap the duration of the animation and end it (in milliseconds). If set to 0, the animation will persist indefinitely until it is ended via the Sequencer Effect Viewer
+* Delay: pause the execution of this sequencer effect for the given amount of milliseconds.
+
 ### Tagger
 * Tagger expands the amount of objects that you can use to block portions of a zone. If you add your Block Zone Tag (from Danger Zone settings) as a tag, Danger Zone will exclude the area of the object from the zone. Supported objects include drawings, tiles, walls, lights (using the radius of light) and tokens. This means you can do things like make standing in the light protect tokens from the dangers of the zone or protect the big bad boss person from being targeted by a danger in the zone.
 
