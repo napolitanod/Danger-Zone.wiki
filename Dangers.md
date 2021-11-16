@@ -20,10 +20,10 @@ Choose a macro to execute at the time the danger is triggered. See module integr
 Plays the audio file at the set volume when the danger is triggered. Include a delay to pause the audio file play from initiating for the given amount of milliseconds.
 
 ### Ambient Local Light
-Adds a local ambient light to the center of the targeted area. In order to generate you must specify a dim or bright light radius. If a lasting effect is generated also, then this light will be placed immediately after that tile is created.
+Adds a local ambient light to the center of the targeted area. In order to generate you must specify a dim or bright light radius. If a lasting effect is generated also, then this light will be placed immediately after that tile is created. If Tagger module is active in your world then you can add a tag to the light that is created.
 
 ### Lasting Effect
-This creates a tile on the scene in the targeted area. In order to generate, you must include a video or image file. If the file is an animation, set the loop option in order to play it in loop or not. 
+This creates a tile on the scene in the targeted area. In order to generate, you must include a video or image file. If the file is an animation, set the loop option in order to play it in loop or not. If Tagger module is active in your world then you can add a tag to the light that is created.
 
 By default the tile will be the same size as the danger dimensions and will be positioned at the center of the target area. Use scale to apply a decimal modifier to increase or decrease the tile size. The delay pauses the creation of the tile for a given amount of milliseconds.
 
