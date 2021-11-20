@@ -10,3 +10,4 @@
 #### [Crumbling Tomb](../wiki/Example:-Crumbling-Tomb)
 #### [Healing Glade - including healing macro example](../wiki/Example:-Healing-Glade)
 #### [Moonbeam - including damage and save macro example](../wiki/Example:-Moonbeam)
+#### [Moonbeam - including damage and save macro example](../wiki/Example:-Movement-Tracking-Fireball)
