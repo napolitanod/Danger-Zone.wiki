@@ -20,7 +20,18 @@ Choose a macro to execute at the time the danger is triggered. See module integr
 Plays the audio file at the set volume when the danger is triggered. Include a delay to pause the audio file play from initiating for the given amount of milliseconds.
 
 ### Ambient Local Light
-Adds a local ambient light to the center of the targeted area. In order to generate you must specify a dim or bright light radius. If a lasting effect is generated also, then this light will be placed immediately after that tile is created. If Tagger module is active in your world then you can add a tag to the light that is created.
+Adds a local ambient light to the center of the targeted area. In order to generate you must specify a dim or bright light radius. If a lasting effect is generated also, then this light will be placed immediately after that tile is created. If walls are created the walls are created first and then the light. If Tagger module is active in your world then you can add a tag to the light that is created.
+
+All lights created include a Danger Zone flag. They may be cleared in bulk using the Clear Danger Zone Lighting button in the Lighting controls area or based on zone settings.
+
+### Walls
+Adds walls around the targeted area based on the selected positions (top, right, bottom, left). In order to generate you must specify at least one of the 4 positions. If a lasting effect is generated also, then this wall will be placed immediately after that tile is created. If Tagger module is active in your world then you can add a tag to the wall that is created. If Wall Height module is active then the wall top and bottom will be given a height equal to the danger depth within the zone target area.
+
+Common settings for walls, such as creating doors and adding restrictions to sight, movement and sound, are available as settings.
+
+If the 'Randomize' setting is checked, this will randomly create walls among the selected walls when the danger is generated. For example, if you select top, bottom and right and select to randomize, then on first generation the danger may create the top wall only and on second it may create the top and right or any other permutation. 
+
+All walls created include a Danger Zone flag. They may be cleared in bulk using the Clear Danger Zone Walls button in the Wall controls area or based on zone settings.
 
 ### Lasting Effect
 This creates a tile on the scene in the targeted area. In order to generate, you must include a video or image file. If the file is an animation, set the loop option in order to play it in loop or not. If Tagger module is active in your world then you can add a tag to the light that is created.
