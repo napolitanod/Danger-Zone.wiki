@@ -25,6 +25,7 @@ Zones are added to scenes and define how and where the zone influences the scene
    * Clear Effects Of This Zone - same as above, but only for lasting effects previously created by this zone.
    * Clear All Lasting Effects - clears all lasting effects.
 * Replace Ambient Light - similar to 'Replace Lasting Effect', but for the ambient lighting.
+* Replace Walls - similar to 'Replace Lasting Effect', but for walls.
 * Flavor - if text is entered here, it will output to chat message when the zone is triggered.  This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
 * Active - use this to enabled or disable a zone. Only active zones can trigger. For non-manually triggered zones, this can also be toggled from the scene navigation.
 
