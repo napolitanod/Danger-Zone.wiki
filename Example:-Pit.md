@@ -5,7 +5,7 @@ Note that the wall bottom and top are set to the zone's depth, which requires th
 ![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/pit.gif)
 
 ## Form Configuration
-![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/pitConfig.jpg)
+![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/pitConfig2.jpg)
 
 ## Assets Used
 * JB2A Patreon webm: Entangle_01_Yellow_400x400.webm
