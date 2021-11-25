@@ -8,6 +8,7 @@
 
 ### Examples
 #### [Crumbling Tomb](../wiki/Example:-Crumbling-Tomb)
+#### [Fog](../wiki/Example:-Fog)
 #### [Healing Glade - including healing macro example](../wiki/Example:-Healing-Glade)
 #### [Moonbeam - including damage and save macro example](../wiki/Example:-Moonbeam)
 #### [Movement Tracking Fireball](../wiki/Example:-Movement-Tracking-Fireball)
