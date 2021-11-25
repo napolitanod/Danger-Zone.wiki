@@ -20,8 +20,12 @@ Note that the wall bottom and top are set to the zone's depth, which requires th
 * DFred's Convenient Effects: not essential, but simplifies adding the prone effect within the danger's active effect.
 
 ## Macro
-//this macro executes a dexterity saving throw (DC16) on targeted tokens and, if those fail, applies damage of 1d6 bludgeoning for each 10 feet of elevation they fall (assumes from depth 0). For those that fail, also sets their elevation equal to the bottom of the target area (i.e the pit bottom).
-//Because this macro is updating the token's elevation and because the zone is triggered by movement (using Aura trigger), it is important that the zone exclusion tag is included on the lasting effect tile (this can be configured in the danger). If you don't mark the area with an exclusion tag the zone will continue to trigger in a loop as the token's elevation is updated by the macro (because this reads as movement).
+/*
+Requires midiQol. For DND5e
+this macro executes a dexterity saving throw (DC16) on targeted tokens and, if those fail, applies damage of 1d6 bludgeoning for each 10 feet of elevation they fall (assumes from depth 0). For those that fail, also sets their elevation equal to the bottom of the target area (i.e the pit bottom).
+
+Because this macro is updating the token's elevation and because the zone is triggered by movement (using Aura trigger), it is important that the zone exclusion tag is included on the lasting effect tile (this can be configured in the danger). If you don't mark the area with an exclusion tag the zone will continue to trigger in a loop as the token's elevation is updated by the macro (because this reads as movement).
+*/
 
 let tokens = args[0].targets, failed = [], updates= [];
 const floor = args[0].targetBoundary.bottom;
