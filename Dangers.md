@@ -33,7 +33,7 @@ Select the part from the list to learn more about each danger part available.
 * Ambient Local Light
 * [Audio](../wiki/Danger-Part:-Audio)
 * [Canvas](../wiki/Danger-Part:-Canvas)
-* Lasting Effect
+* [Lasting Effect](../wiki/Danger-Part:-Lasting-Effect)
 * Move Tokens
 * Primary Effect
 * Secondary Effect
