@@ -29,7 +29,7 @@ Choose a macro to execute at the time that the danger is triggered. See module i
 
 ## Danger Parts
 Select the part from the list to learn more about each danger part available.
-* [Active Effect](../wiki/Active-Effect)
+* [Active Effect](../wiki/Danger-Part:-Active-Effect)
 * Ambient Local Light
 * Audio
 * Canvas
