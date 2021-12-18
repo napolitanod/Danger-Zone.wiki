@@ -19,21 +19,24 @@ Also shown here is the optional location of zone triggers adjacent to the macro 
 * MidiQol (not required, but made writing the macro easier)
 
 ## Macro
-let tokens = args[0].targets, saved = [], failed = [];
+const tokens = args[0].targets, saved = [], failed = [];
+const DC = 9;
 
 if(!tokens?.length) {return}
 
-let damageRoll = new Roll(\`2d10\`).evaluate({async:false})
+let damageRoll = await new Roll("2d10").evaluate();
 
 for(let token of tokens){
-  let save = await token.actor.rollAbilitySave("con")
-  if(save.total <= 8) {failed.push(token)}
-  else {saved.push(token)}
+  let save = await token.actor.rollAbilitySave("con");
+  if(save.total < DC) {
+      failed.push(token)
+    } else {
+        saved.push(token)
+    }
 }
 
 let hf = Math.floor(damageRoll.total/2); 
-
-let halfDamage = new Roll(\`${hf}\`).evaluate({async:false})
+let halfDamage = new Roll(`${hf}`).evaluate({async:false})
 
 if(failed.length){
    new MidiQOL.DamageOnlyWorkflow(null, null, damageRoll.total, "radiant", failed, damageRoll, {flavor: 'Struck by moon beam for ' + damageRoll.result +' radiant damage'})
