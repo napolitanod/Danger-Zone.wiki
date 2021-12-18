@@ -21,7 +21,7 @@
 ## Monk's Active Tiles Integration
 > the lasting effect danger part includes additional options if you have Monk's Active Tiles installed.
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/LastingEffectPartMonks.JPG" height="400">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/LastingEffectPartMonks.JPG" height="500">
 
 * **Run Macro** and **Macro Args:** set the tile to use Monk's Active Tile macro action. Ssee Monk's Active Tiles documentation for how these settings impact the macro behavior.
 * **Add Token Teleportation:** tap into Monk's Active Effects teleport trigger. The tile teleportation destination will be another random location in the zone.
