@@ -39,3 +39,6 @@ Select the part from the list to learn more about each danger part available.
 * Secondary Effect
 * Token Effect
 * Token Interaction
+* Token Says
+* Token Spawn
+* Walls
