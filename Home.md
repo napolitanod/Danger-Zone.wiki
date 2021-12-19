@@ -1,5 +1,3 @@
-**This wiki is being updated for Foundry VTT 9 - WIP**
-
 ### [Dangers](../wiki/Dangers)
 ### [Zones](../wiki/Zones)
 ### [Triggers](../wiki/Triggers)
