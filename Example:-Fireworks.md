@@ -10,3 +10,5 @@ This very simple danger implements fireworks to a scene. The wildcard feature is
 * JB2A Patreon webm: Fireworks (various)
 * Game-icons.net: firework-rocket.svg
 
+** Modules Used
+* Sequencer
