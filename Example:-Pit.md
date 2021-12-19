@@ -20,7 +20,7 @@ Note that the wall bottom and top are set to the zone's depth, which requires th
 * DFred's Convenient Effects: not essential, but simplifies adding the prone effect within the danger's active effect.
 
 ## Macro
-**With Foundry VTT 9 using Danger Zone 1.0.4 or higher, the below can now be replaced by directly using the Token Interaction danger part which includes tabs for saving throws and token damage.
+**With Foundry VTT 9 using Danger Zone 1.0.4 or higher, the below can now be replaced by directly using the Token Interaction danger part which includes tabs for saving throws and token damage.**
 
 /*
 Requires midiQol. For DND5e
