@@ -35,10 +35,10 @@ Select the part from the list to learn more about each danger part available.
 * [Canvas](../wiki/Danger-Part:-Canvas)
 * [Lasting Effect](../wiki/Danger-Part:-Lasting-Effect)
 * [Move Tokens](../wiki/Danger-Part:-Move-Tokens)
-* Primary Effect
-* Secondary Effect
-* Token Effect
-* Token Interaction
-* Token Says
-* Token Spawn
-* Walls
+* [Primary Effect](../wiki/Danger-Part:-Primary-Effect)
+* [Secondary Effect](../wiki/Danger-Part:-Secondary-Effect)
+* [Token Effect](../wiki/Danger-Part:-Token-Effect)
+* [Token Interaction (e.g. damage and saves)](../wiki/Danger-Part:-Token-Interaction)
+* [Token Says](../wiki/Danger-Part:-Token-Says)
+* [Token Spawn](../wiki/Danger-Part:-Token-Spawn)
+* [Walls](../wiki/Danger-Part:-Walls)
