@@ -1,7 +1,7 @@
 # Audio Danger Part
 > Plays an audio track.
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/audioPart.JPG" height="300">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/audioPart2.JPG" height="300">
 
 * **Audio Source:** the location in your data where the audio file is located.
 * **Delay Start:** delays the playing of the audio file for the given amount of milliseconds after the danger triggers.
