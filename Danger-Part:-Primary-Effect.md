@@ -1,7 +1,7 @@
 # Primary Effect Danger Part
 > Plays an animated effect within the targeted location. **Requires Sequencer module**.
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/PrimaryEffectPart.JPG" height="500">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/PrimaryEffectPart2.JPG" height="500">
 
 * **Image or Video:** the file path to the .webm, .png or other image that will display in the tile.
 * **Randomize Wildcard .webm:** check this box to have the returned image randomized based on the file path provided (the file path must make use of at least one wildcard operator). Allows for varying the image displayed for the primary effect.
