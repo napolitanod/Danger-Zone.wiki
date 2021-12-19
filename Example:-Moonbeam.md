@@ -19,6 +19,8 @@ Also shown here is the optional location of zone triggers adjacent to the macro 
 * MidiQol (not required, but made writing the macro easier)
 
 ## Macro
+**With Foundry VTT 9 using Danger Zone 1.0.4 or higher, the below can now be replaced by directly using the Token Interaction danger part which includes tabs for saving throws and token damage.
+
 const tokens = args[0].targets, saved = [], failed = [];
 const DC = 9;
 
