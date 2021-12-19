@@ -18,5 +18,10 @@
   3. Generate on fail only: those tokens that failed the save are the ones affected by this part.  If a part is at the scene level (e.g. lasting effect), then this requires at least one failure to be made in order for the danger to be generated.
 
 
-
+## Token Damage (requires DnD5e game system and midiQol module)
+> Generate a damage or healing on targeted tokens.
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/tokenInteractionDamage.JPG" height="400">
+* **Damage type and roll:** set the damage type and the damage formula, which can be any roll formula. Also accepts some parameters.
+  1. @elevation: this parameter outputs the amount of elevation that the token was moved by the danger (in absolute terms).
+  2. @movement: this parameter outputs the maximum number of grid squares the token was moved by the danger.
 * **Delay Start:** delays the token movement for the given amount of milliseconds after the danger triggers.
