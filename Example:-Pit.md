@@ -20,6 +20,8 @@ Note that the wall bottom and top are set to the zone's depth, which requires th
 * DFred's Convenient Effects: not essential, but simplifies adding the prone effect within the danger's active effect.
 
 ## Macro
+**With Foundry VTT 9 using Danger Zone 1.0.4 or higher, the below can now be replaced by directly using the Token Interaction danger part which includes tabs for saving throws and token damage.
+
 /*
 Requires midiQol. For DND5e
 this macro executes a dexterity saving throw (DC16) on targeted tokens and, if those fail, applies damage of 1d6 bludgeoning for each 10 feet of elevation they fall (assumes from depth 0). For those that fail, also sets their elevation equal to the bottom of the target area (i.e the pit bottom).
