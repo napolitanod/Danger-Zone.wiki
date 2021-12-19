@@ -16,5 +16,6 @@ Note that, within the saving throw settings, I can control how saving throw resu
 
 ## Module Integration
 * midiQol (for damage workflow)
+* Sequencer (for secondary effect)
 * Warp Gate (for token spawning)
 
