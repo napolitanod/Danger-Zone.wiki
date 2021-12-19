@@ -19,7 +19,7 @@
 #### [Fog](../wiki/Example:-Fog)
 #### [Healing Glade](../wiki/Example:-Healing-Glade)
 #### [Movement Tracking Fireball](../wiki/Example:-Movement-Tracking-Fireball)
-
+#### [Shocking Orb](../wiki/Example:-Shocking-Orb)
 
 ### Examples - Foundry VTT V8
 #### [Moonbeam - including damage and save macro example (FVTT v8)](../wiki/Example:-Moonbeam)
