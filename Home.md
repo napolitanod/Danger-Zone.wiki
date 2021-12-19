@@ -13,6 +13,7 @@
 ***
 
 ### Examples - Foundry VTT V9
+#### [Movement Tracking Fireball](../wiki/Example:-Movement-Tracking-Fireball)
 #### [Fireworks](../wiki/Example:-Fireworks)
 #### [Fog](../wiki/Example:-Fog)
 
@@ -21,5 +22,4 @@
 #### [Crumbling Tomb (FVTT v8)](../wiki/Example:-Crumbling-Tomb)
 #### [Healing Glade - including healing macro example (FVTT v8)](../wiki/Example:-Healing-Glade)
 #### [Moonbeam - including damage and save macro example (FVTT v8)](../wiki/Example:-Moonbeam)
-#### [Movement Tracking Fireball (FVTT v8)](../wiki/Example:-Movement-Tracking-Fireball)
 #### [Pit (FVTT v8)](../wiki/Example:-Pit)
