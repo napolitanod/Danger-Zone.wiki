@@ -14,7 +14,7 @@
 
 ### Examples
 #### [Crumbling Tomb (FVTT v8)](../wiki/Example:-Crumbling-Tomb)
-#### [Fog (FVTT v8)](../wiki/Example:-Fog)
+#### [Fog](../wiki/Example:-Fog)
 #### [Healing Glade - including healing macro example (FVTT v8)](../wiki/Example:-Healing-Glade)
 #### [Moonbeam - including damage and save macro example (FVTT v8)](../wiki/Example:-Moonbeam)
 #### [Movement Tracking Fireball (FVTT v8)](../wiki/Example:-Movement-Tracking-Fireball)
