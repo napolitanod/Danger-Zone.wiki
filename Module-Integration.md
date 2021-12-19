@@ -13,59 +13,33 @@ If installed, lasting effects with a depth that is not 0 will generate as a bett
 At the current time the active effect on the Zone Type uses the base active effect form. However, if DAE is installed you will gain any benefits from using DAE when the zone type effect is applied to a token.
 
 ### Kandashi's Fluid Canvas
-![image](https://user-images.githubusercontent.com/22696153/131542485-3eb6c663-586a-45d6-95e2-665c9a03c5da.png)
-If installed, most of the effects available within Kandashi's Fluid Canvas are made available to select from in the zone type form. Parameter options influence the effect following that module's [API](https://github.com/kandashi/kandashis-fluid-canvas/blob/master/API.md) rules.
-* Delay: pause the fluid canvas effect from triggering after the zone triggers for the entered amount of milliseconds.
+This module unlocks the canvas danger part. See that part's wiki page for more detail on how canvas wide effects can be triggered in a danger.
 
 ### Levels
 If levels is installed, lasting effects and ambient lighting with a depth that is not 0 will generate with a bottom and top at elevation to the danger's depth.
 
+### midiQol
+For dnd5e, Danger Zone integrates with midiQol in order to run the damage workflow associated with the token response token damage part.
+
 ### Monk's Active Tiles
-![image](https://user-images.githubusercontent.com/22696153/131545430-00864295-b4e9-48c4-a4af-a7e51db301e1.png)
-In the event that the zone type creates a lasting effect, if installed, Monk's Active Tiles actions can be added to that tile. The tile triggers will be set to active, without restriction to token, control or amount of triggers per token, and will trigger on enter 100% of the time. Currently there are 2 options:
-
-#### Macros
-* Add the selected macro to the lasting effect's tile actions. Other options provided here follow this module's definitions for this action type.
-
-#### Teleport
-* Embed the teleport action into the lasting effect's tile. The location teleported to will be a second random location within the zone. Options provided follow this module's definitions for this action type with the following additions:
-     * Twin: Creates a second tile at the teleport location that carries the same lasting effect settings as the first, but with a teleport location that points back to the first lasting effect. In  other words, the two new tiles will be paired and will teleport between each other.
+In the event that the zone type creates a lasting effect, if installed, Monk's Active Tiles actions can be added to that tile. The tile triggers will be set to active, without restriction to token, control or amount of triggers per token, and will trigger on enter 100% of the time. See the wiki page on the lasting effect danger part for more information.
 
 ### Sequencer 
-![image](https://user-images.githubusercontent.com/22696153/131546705-20c9ac83-8795-4b61-886a-2bcf30e49864.png)
-If sequencer is installed, you have access to add temporary effects to the zone type. These begin execution asynchronously before the lasting effect is created and add the selected animations to enhance the visual effect when the zone is triggered. Effects are located at the center of the targeted area. Both the primary and secondary effects have the same settings, but the primary appears above the tokens on the scene and the secondary will appear under the tokens on the scene.
-* File: the given file to play. See other available modules, such as JB2A, for ready available animations to use. The primary or secondary effect will not generate unless this is populated.
-* Scale: increases or decreases the scale of the animation from that file's default (in decimal multiplier form with 1.0 being the file's default size).
-  * note: if you have enabled Source to Target then scale indicates the multiplier against the effect grid size (with base value of 200 pixels). For JB2A effects, this typically can be left at 1 because Sequencer will manage the grid size accordingly.
-* Repeats: uses the sequencer .repeats() method in order to generate the animation an additional number of times (as a count of repeats).
-* Duration: uses the sequencer .duration() method in order to cap the duration of the animation and end it (in milliseconds).
-  * note: if you have enabled Source to Target then duration marks the time difference between effects when multiple sources are on the scene for the same danger. A 0 value will have each one play as soon as the prior one completes. A negative value will move effects closer to simultaneous triggering. This timing is measured in milliseconds.
-* Delay: pause the execution of this sequencer effect for the given amount of milliseconds.
-* Source to Target: Use for effects that generate from a source (for example, magic missile). Add a tag to indicate how Danger Zone can determine the source on the scene. At least one drawing on that scene must have a text label matching this tag (there can be more). Danger Zone will draw the effect from the source to the zone's target. See Tagger module below for additional options.
-
-![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/tokeneffects.JPG)
-#### Token Effects (Sequencer)
-Sequencer also enables effects that evoke on the token itself. These move with the token and can either persist or fade after the specified duration.
-* File: the given file to play. See other available modules, such as JB2A, for ready available animations to use. The token effect will not generate unless this is populated.
-* Scale: increases or decreases the scale of the animation from that file's default (in decimal multiplier form with 1.0 being the file's default size).
-* Duration: uses the sequencer .duration() method in order to cap the duration of the animation and end it (in milliseconds). If set to 0, the animation will persist indefinitely until it is ended via the Sequencer Effect Viewer
-* Delay: pause the execution of this sequencer effect for the given amount of milliseconds.
+Sequencer unlocks a host of temporary and persistent visual effects options, including primary and secondary effects on the scene and token effects. See the wiki pages for these related danger parts for more information. 
 
 ### Tagger
 Tagger expands the amount of objects that you can use to block portions of a zone. If you add your Block Zone Tag (from Danger Zone settings) as a tag, Danger Zone will exclude the area of the object from the zone. Supported objects include drawings, tiles, walls, lights (using the radius of light) and tokens. This means you can do things like make standing in the light protect tokens from the dangers of the zone or protect the big bad boss person from being targeted by a danger in the zone.
 If installed, on the Danger form you can also add tags to ambient lights, lasting effects, walls and tokens generated by that Danger. When your Block Zone Tag is added here, it effectively provides you the ability to exclude the grids from the zone where that last effect generates.
 Tagger can also be used with Source to Target effects when it comes to the primary effect, broadening the entities that you can use as sources. For example, you can tag a token with the Source to Target tag, making it so the primary effect appears to generate from that token.
 
+### Times Up
+If times up and DAE are installed, then the Active Effect part will include an option to execute the DAE macro each turn.
+
 ### Token Says
-![image](https://user-images.githubusercontent.com/22696153/131543713-193c3cd2-9283-4dd5-85cd-86e1f67c87c4.png)
-If installed, Token Says functionality is available for use utilizing that module's .saysDirect() method in the [API](https://github.com/napolitanod/Token-Says/blob/main/README.md). Any token targeted by a zone using a zone type with Token Says parameters set will invoke that token to say something.
+If installed, the Token Says danger part becomes available for use utilizing that module's .saysDirect() method in the [API](https://github.com/napolitanod/Token-Says/blob/main/README.md). 
 
 ### Wall Height
 If the Wall Height module is active in the world then any walls generated by a danger that have a depth will be given a top and bottom recognized by Wall Height.
 
 ### Warp Gate
-![image](https://user-images.githubusercontent.com/22696153/131544351-5b8836d1-e3b0-4d7c-950b-43c7a8106818.png)
-If installed, Warp Gate will summon the given actor as a token to the location targeted by the zone that uses a zone type with this configured. You can summon either a specific actor each time or point to a rollable table in order to randomize the actor summoned.
-* Delay: pause executing Warp Gate for the amount of stated milliseconds after the zone triggers.
-* Duplicates: Set the number of tokens to spawn to the targeted location, with the default being 1.
-* Tag: if Tagger is installed this option is available to you, allowing you to add a tag to the tokens created.
+If installed, the Spawn token danger part is made available in the danger for creating new tokens as part of danger trigger.
