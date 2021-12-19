@@ -1,5 +1,5 @@
-## Zones Trigger Zone Types
-Each zone has a zone type associated with it. The zone type defines the size of the target area and the effects. The zone defines if, when and where a zone type is triggered. This page talks about the if and the when portion of the zone trigger.
+## Zone Triggers
+Each zone has a danger associated with it. The danger defines the size of the target area and the effects. The zone defines if, when and where a danger is triggered. This page talks about the if and the when portion of the zone trigger.
 
 ### Determine If and When a Zone Triggers
 There are four factors that determine if and when a zone is triggered.
