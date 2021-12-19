@@ -3,7 +3,7 @@
 
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/tokenSaysPart.JPG" height="300">
 
-* **Type:** choose audio track or chat bubble/message for saying.
+* **Type:** choose audio track or chat bubble/message for saying. Audio tracks play from a playlist while chat messages generate from direct text or randomly from a rollable table.
 * **Compendium:** enter the compendium name to source the playlist or rollable table from. If left blank then these are sourced from the world, provided that Token Says settings allow for that.
 * **Saying Source:** the name of the playlist or rollable table to pull from. If this is an audio saying then the playlist name is required, else this can be left blank for chat message sayings.
 * **Saying:** the name of the track to play or the actual text to chat. If this is left blank then the saying is randomly generated from the provided playlist or rollable table.
