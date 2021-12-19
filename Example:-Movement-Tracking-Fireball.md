@@ -4,8 +4,8 @@ This zone introduces a fire ball to the map which is triggered by token movement
 ![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/dzfb4.gif)
 
 ## Form Configuration
-![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/FireballConfig1.JPG)
-![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/FireballConfig2.JPG)
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/exampleFireBallConfig2.JPG" height="800px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/exampleFireBallZone.JPG" width="385px">
 
 ## Assets Used
 * JB2A Patreon webm: FireballLoop_01_Orange_800x800.webm
