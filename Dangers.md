@@ -34,7 +34,7 @@ Select the part from the list to learn more about each danger part available.
 * [Audio](../wiki/Danger-Part:-Audio)
 * [Canvas](../wiki/Danger-Part:-Canvas)
 * [Lasting Effect](../wiki/Danger-Part:-Lasting-Effect)
-* Move Tokens
+* [Move Tokens](../wiki/Danger-Part:-Move-Tokens)
 * Primary Effect
 * Secondary Effect
 * Token Effect
