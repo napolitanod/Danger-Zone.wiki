@@ -1,4 +1,4 @@
-# Active Effect Danger Part
+# Audio Danger Part
 > Plays an audio track.
 
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/audioPart.JPG" height="300">
