@@ -7,7 +7,7 @@ triggers the given zone on the given scene or the world zone. Note that the dang
 * @param {string} zoneName - the zone's title or the danger's title if triggering a world zone.
 * @param {string} sceneId - the scene id. If '' is passed in then the current scene is used.
 * @param {object} options - optional object with configuration data as follows
-  > e.g. {activeOnly: true, location: {x:2090, y:1090 , z:8}
+  > e.g. {activeOnly: true, location: {x:2090, y:1090 , z:8}, scope: 'scene'
   >
   > activeOnly {boolean} - if set to true, the zone won't trigger if it is not active
   >
