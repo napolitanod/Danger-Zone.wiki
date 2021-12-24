@@ -38,6 +38,12 @@ Zones are added to scenes and define how and where the zone influences the scene
 * Flavor - if text is entered here, it will output to chat message when the zone is triggered.  This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
 * Active - use this to enabled or disable a zone. Only active zones can trigger. For non-manually triggered zones, this can also be toggled from the scene navigation.
 
+## Converting a World Zone into a Scene Zone
+A danger can be configured to include a world zone danger part. This makes it so that the danger can be triggered from any scene without it requiring scene configuration. A world zone can be easily copied to a scene for local customization. By right clicking on the world zone's trigger button within the active scene that you want to copy the world zone to, this will pop open a zone form that can be configured and, if submitted, will create a local scene copy of that world zone. 
+
+## Copying a World Zone to a Different Scene
+A copy button is available from within a scene's zone configuration form. Clicking this button will launch the copy dialog which can be used to copy a zone over to the scene from another scene. All zone settings are copied except for the zone dimensions, which are set to the new scene's dimensions.
+
 ### Locations Outside of Zone Boundary
 In some cases a zone may target a location outside of the defined boundary dimensions. This can occur if:
 1. the GM chooses the location of the zone effects on trigger.
