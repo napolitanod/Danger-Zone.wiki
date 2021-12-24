@@ -42,3 +42,4 @@ Select the part from the list to learn more about each danger part available.
 * [Token Says](../wiki/Danger-Part:-Token-Says)
 * [Token Spawn](../wiki/Danger-Part:-Token-Spawn)
 * [Walls](../wiki/Danger-Part:-Walls)
+* [World Zone](../wiki/Danger-Part:-World-Zone)
