@@ -14,6 +14,7 @@ Zones are added to scenes and define how and where the zone influences the scene
 * Loop Count - set the number of times the zone will execute a danger when it is triggered.
 * Likelihood - see [Triggers](../Triggers)
 * Choose Location - if enabled, location will not be chosen randomly in the zone when the zone triggers. Instead, the GM will be prompted to choose the location. See the section below on 'Locations Outside of Zone Boundary'
+* Skip Elevation Prompt - if enabled and 'Choose Location' is enabled, this will suppress the prompt to enter an elevation when zone is triggered. The elevation will default to 0.
 
 * Source actor - optionally associate an actor to this zone, making it the source actor. Various danger parts may associate to the source actor in determining how they affect the zone on trigger. The source actor may also impact when and if the zone triggers. Source actors tend to be things like boss monsters, main villains, or lair monsters.
 * Trigger influence - 
