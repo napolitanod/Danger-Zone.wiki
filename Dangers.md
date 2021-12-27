@@ -35,6 +35,7 @@ Select the part from the list to learn more about each danger part available.
 * [Canvas](../wiki/Danger-Part:-Canvas)
 * [Lasting Effect](../wiki/Danger-Part:-Lasting-Effect)
 * [Move Tokens](../wiki/Danger-Part:-Move-Tokens)
+* [Mutate](../wiki/Danger-Part:-Mutate)
 * [Primary Effect](../wiki/Danger-Part:-Primary-Effect)
 * [Secondary Effect](../wiki/Danger-Part:-Secondary-Effect)
 * [Token Effect](../wiki/Danger-Part:-Token-Effect)
