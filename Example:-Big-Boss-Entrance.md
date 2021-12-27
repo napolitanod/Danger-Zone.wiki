@@ -31,6 +31,7 @@ Overall, the sequence is made up of 4 zones and 2 dangers. Three of the zones ar
 * Token Says (for the boss laughing at the end)
 
 ### One of the 3 Explosion zones and the Summon Wraith zone.
+> note the red box to indicate that each of the 3 explosion zones will differ by their start and end dimensions, though all should be set to 2x2 dimensions on the scene and set to have no bleed.
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/examples/exampleExplosion3.JPG" width="800px">
 
 
