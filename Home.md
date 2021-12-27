@@ -12,7 +12,7 @@
 
 ### Examples - Foundry VTT V9
 #### [Ankheg Ground Burst](../wiki/Example:-Ankheg-Ground-Burst)
-#### [Big Baddie Entrance](../wiki/Example:-Big-Baddie-Entrance)
+#### [Boss Monster Entrance](../wiki/Example:-Boss-Monster-Entrance)
 #### [Crumbling Tomb](../wiki/Example:-Crumbling-Tomb)
 #### [Fireworks](../wiki/Example:-Fireworks)
 #### [Fog](../wiki/Example:-Fog)
