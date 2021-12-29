@@ -2,7 +2,7 @@ The following methods are available on the api either on dangerZone or game.modu
 
 ## triggerZone (zoneName, sceneId, options = {})
 ASYNC
-triggers the given zone on the given scene or the world zone. Note that the danger doesn't need to have a world zone part configured in order to trigger it as a world zone.
+triggers the given zone on the given scene or the world zone. Note that the danger doesn't need to have a world zone part configured in order to trigger it as a world zone. In order to give players the ability to call this in macro you must have the module socketlib installed and active in the world and the GM must have enabled the API for players (this is done in the Danger Zone configuration settings)
 
 * @param {string} zoneName - the zone's title or the danger's title if triggering a world zone.
 * @param {string} sceneId - the scene id. If '' is passed in then the current scene is used.
