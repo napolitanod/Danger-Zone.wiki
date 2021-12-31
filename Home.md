@@ -16,6 +16,7 @@
 #### [Crumbling Tomb](../wiki/Example:-Crumbling-Tomb)
 #### [Fireworks](../wiki/Example:-Fireworks)
 #### [Fog](../wiki/Example:-Fog)
+#### [Goblin Boss (API Example)](../wiki/Example:-Goblin-Boss)
 #### [Healing Glade](../wiki/Example:-Healing-Glade)
 #### [Movement Tracking Fireball](../wiki/Example:-Movement-Tracking-Fireball)
 #### [Shocking Orb](../wiki/Example:-Shocking-Orb)
