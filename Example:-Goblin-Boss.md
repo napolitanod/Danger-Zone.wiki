@@ -12,6 +12,9 @@ This is the full macro used to execute the danger from macro. Note in the above 
 dangerZone.triggerZone ("Goblin Boss Harass", '', {scope:'world'})
 ````
 
+## Mutation Data
+This example pulls from the example mutation data provided in Warpgate help: https://github.com/trioderegion/warpgate/wiki/Mutating-Goblin 
+
 ## Assets Used
 * JB2A Patreon webm: modules/jb2a_patreon/Library/Generic/Impact/Impact_09_Regular_Green_400x400.webm
 * Game-icons.net: sonic-shout.svg
