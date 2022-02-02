@@ -7,21 +7,29 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 * Right click a zone button that is displayed on the scene. This will open the form for that zone. Does not work for zones that are grouped under the random button.
 * Note that **world zones** must be configured from within the danger itself. If a world zone is configured from a scene (by right clicking the button for that world zone) you can save a copy of the world zone to the scene with scene specific configurations.
 
-### zone Basics
+### Zone Basics
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneBasics.JPG"  height="250px">
 
-## Configuring the Danger Zone
-
-* Title - give the zone a title that helps you identify it. 
+* **Title** - give the zone a title that helps you identify it. 
   * The title, along with the trigger name, will display on hover over zone buttons that are displayed in the scene navigation.
-* Danger - assign the zone to a danger. The danger defines the effects that occur in the zone.
-* Active - use this to enabled or disable a zone. Only active zones can trigger. For non-manually triggered zones, this can also be toggled from the scene navigation.
-* Flavor - if text is entered here, it will output to chat message when the zone is triggered.  
+* **Danger** - assign the zone to a danger. The danger defines the effects that occur in the zone.
+* **Active** - use this to enabled or disable a zone. Only active zones can trigger. For non-manually triggered zones, this can also be toggled from the scene navigation.
+* **Flavor** - if text is entered here, it will output to chat message when the zone is triggered.  
   * This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
 
+### Zone Dimensions
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneDimensions.JPG"  height="250px">
 
-* Dimensions - set the start and end pixel locations of the zone within the map. All grid points within the boundaries defined are considered part of the zone. Use the picker button to assist in selecting the zone dimensions. Also set the bottom and top range for depth. If bottom and top are the same (e.g. if both are set to 0) then the depth is infinite.
-* Bleed - check this box if you want zone types with areas greater than 1 x 1 to exceed the dimensions of the zone when it comes to selecting the location of zone effects. Otherwise, the zone type effects will be constrained to invoke fully within the zone boundaries. If NOT enabled, for each unit above one that the zone type area extends, the possible number of grid rows or columns that can be selected is reduced by 1. Given that, when bleed is enabled, each grid unit has an equal likelihood chance of being targeted when a zone triggers, not enabling the bleed for zone type areas > 1 will result in squares closer to the center having a higher likelihood of being included in the target area. To illustrate this, think of a chess board where you are placing a post-it note and where the note cannot exceed the edges of the board. Those squares that are located in the corners of the board have only 1 position where the post-it note can cover them, while those closer to the center may be covered with multiple note positions. See the 'Locations Outside of Zone Boundary' section below for more information regarding how bleed impacts zone effects and targeting.
+* **Dimensions** - set the start and end pixel locations of the zone within the map. 
+  * All grid points within the boundaries defined are considered part of the zone. 
+  * Use the picker button to assist in selecting the zone dimensions. Also set the bottom and top range for depth. 
+  * If bottom and top are the same (e.g. if both are set to 0) then the depth is infinite.
+
+* **Bleed** - check this box if you want zone types with areas greater than 1 x 1 to exceed the dimensions of the zone when it comes to selecting the location of zone effects. Otherwise, the zone type effects will be constrained to invoke fully within the zone boundaries. 
+  * If NOT enabled, for each unit above one that the zone type area extends, the possible number of grid rows or columns that can be selected is reduced by 1. Given that, when bleed is enabled, each grid unit has an equal likelihood chance of being targeted when a zone triggers, not enabling the bleed for zone type areas > 1 will result in squares closer to the center having a higher likelihood of being included in the target area. To illustrate this, think of a chess board where you are placing a post-it note and where the note cannot exceed the edges of the board. Those squares that are located in the corners of the board have only 1 position where the post-it note can cover them, while those closer to the center may be covered with multiple note positions. See the 'Locations Outside of Zone Boundary' section below for more information regarding how bleed impacts zone effects and targeting.
+* **Stretch** - affixes the top or bottom location so that danger targeting depth may vary within the other dimension while remaining set in the fixed dimension. 
+  * For example, if 'Descend from Sky' is selected, then only the bottom of the danger within the zone will vary. Tokens at or above that elevation will all be targeted even if the danger itself doesn't have infinite depth.
+  * Useful for effects such as lava leaping up from the ground (where the lava projective would pass through everything between the ground level and the top of its arc) or lightning striking from above (where lightning would pass through everything between the point of impact and above)
 
 * Trigger - see [Triggers](../Triggers)
 * Randomize - see [Triggers](../Triggers)
