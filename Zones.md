@@ -44,7 +44,15 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 ### Zone Source
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneSource.JPG"  height="300px">
 
-* **Source actor** - optionally associate an actor to this zone, making it the source actor. Various danger parts may associate to the source actor in determining how they affect the zone on trigger. The source actor may also impact when and if the zone triggers. Source actors tend to be things like boss monsters, main villains, or lair monsters.
+* **Source Area** - optionally associate a placeable on the scene with the zone with the possibility of influence zone behavior.
+  * No source area defined - there is no source area in this zone.
+  * Grids containing danger created placeables (requires Tagger module) - any space on the canvas that contains a tile, wall or light that was created by the danger is considered part of the source area (define the danger in the dropdown that appears beneath this).
+  * Grids containing danger created tiles - any space on the canvas that contains a tile that was created by a danger is considered part of the source area (define the danger in the dropdown that appears beneath this)
+  * Grids containing tagged placeables - any space on the canvas that contains a tile, token, wall, drawing or light that has the given tag is considered part of the source area (requires Tagger, though can be done with drawing text if you don't have Tagger module).
+  * Grids containing source actor - any space on the canvas that contains a token that matches source actor is considered part of the source area 
+  * Grids containing zone created placeables (requires Tagger module) - any space on the canvas that contains a tile, wall or light that was created by the zone is considered part of the source area (define the zone in the dropdown that appears beneath this). World zones are not supported.
+  * Grids containing zone created tiles - any space on the canvas that contains a tile that was created by the zone is considered part of the source area (define the zone in the dropdown that appears beneath this). World zones are not supported.
+* **Source Actor** - optionally associate an actor to this zone, making it the source actor. Various danger parts may associate to the source actor in determining how they affect the zone on trigger. The source actor may also impact when and if the zone triggers. Source actors tend to be things like boss monsters, main villains, or lair monsters.
 * **Trigger influence** - 
   1. Zone triggers regardless of source - this means source has no influence on the zone trigger.
   2. Zone only triggers if source on scene - at least one token related to the source actor must be on the scene or one source area must be on the scene in order for the zone to trigger.
