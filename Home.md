@@ -13,7 +13,7 @@
 ### Examples - Foundry VTT V9
 #### [Ankheg Ground Burst](../wiki/Example:-Ankheg-Ground-Burst)
 #### [Boss Monster Entrance](../wiki/Example:-Boss-Monster-Entrance)
-#### [Combat Within a Burning Building] (../wiki/Example:-Fire)
+#### [Combat Within a Burning Building](../wiki/Example:-Fire)
 #### [Crumbling Tomb](../wiki/Example:-Crumbling-Tomb)
 #### [Fireworks](../wiki/Example:-Fireworks)
 #### [Fog](../wiki/Example:-Fog)
