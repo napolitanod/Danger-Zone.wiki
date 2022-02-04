@@ -2,6 +2,9 @@ This zone features a burning structure where the source of the fire spreads grad
 
 Not shown here, drawings have been added to the scene and their opacity set to 0 in order to serve as the original source of the fire. Each drawing has the text 'dzFire'. If using tagger you can tag things like tiles in order to perform the same effect. See within the form configuration below that each new fire tile placed onto the map also has 'dzFire' as a tag, so each lasting effect trigger serves as a source area for the 2 zones.
 
+#### [Video Walkthrough](https://youtu.be/qArHy50NNgk)
+
+
 ![](https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/examples/spreadingFire.gif)
 
 ## Form Configuration
