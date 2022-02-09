@@ -15,6 +15,7 @@
 #### [Boss Monster Entrance](../wiki/Example:-Boss-Monster-Entrance)
 #### [Combat Within a Burning Building](../wiki/Example:-Fire)
 #### [Crumbling Tomb](../wiki/Example:-Crumbling-Tomb)
+#### [Fire Pits Anywhere (world zone example)](../wiki/Example:-Fire-Pit)
 #### [Fireworks](../wiki/Example:-Fireworks)
 #### [Fog](../wiki/Example:-Fog)
 #### [Goblin Boss (API Example)](../wiki/Example:-Goblin-Boss)
