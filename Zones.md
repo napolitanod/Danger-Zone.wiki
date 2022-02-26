@@ -38,6 +38,10 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 * **Randomize** - see [Triggers](../Triggers)
 * **Likelihood** - see [Triggers](../Triggers)
 * **Loop Count** - set the number of times the zone will execute a danger when it is triggered.
+* **Loop Operation** - configure how each loop is triggered in relation to the trigger 'Delay Start'.
+  * **Sequential**: Delay is applied before each trigger in the loop and each triggered effect is waited to complete until the next loop trigger is generated.
+  * **Staggered**: Delay is applied separately on each trigger in the loop (randomized delay is calculated for each loop) and all loops are triggered together.
+  * **Together**: Delay is applied once directly after the first trigger then all loops are triggered at the same time.
 * **Delay Start** - Delay the start of the danger effects. If the number differs between the provided minimum and maximum then the final delay will be randomly generated within the range between the two.
   * Random delay is particularly useful if the trigger is looped in order to give a more organic feel to each danger.
 
@@ -72,6 +76,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 * **Skip Elevation Prompt** - if enabled and 'Choose Location' is enabled, this will suppress the prompt to enter an elevation when zone is triggered. The elevation will default to 0.
 * **Danger Targets All Tokens** - if enabled, all tokens in the area targeted when the zone triggers will be considered targets of applicable effects. Otherwise only one token is selected at random.
 * **Always Hits a Token** - if enabled, confines the randomness of zone effects so that each time the zone triggers it will always select a location that has at least one token in it.
+* **Target Current Combatant** - for combat scoped triggers, have the zone target the current combatant when the zone triggers.
 
 ### Zone Clear
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneClear.JPG"  height="250px">
