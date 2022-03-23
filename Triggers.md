@@ -29,4 +29,7 @@ Each zone has a given likelihood. This is the percent chance that the zone will 
 #### 4. Is zone enabled?
 Only active zones can be triggered.
 
-Assuming all 4 conditions are met, the zone will be triggered. Zones are triggered one at a time in workflow fashion following a trigger condition.
+#### 5a. Is combatant in zone?
+If zone is triggered by a combat event and the zone has the 'Combatant is in zone' setting enabled then the current combatant must be in the zone else it will not trigger.
+
+Assuming all 5 conditions are met, the zone will be triggered. Zones are triggered one at a time in workflow fashion following a trigger condition.
