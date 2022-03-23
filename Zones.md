@@ -35,6 +35,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTrigger.JPG"  height="300px">
 
 * **Trigger** - see [Triggers](../Triggers)
+* **Combatant is in zone** - Displayed for combat event triggers. See [Triggers](../Triggers)
 * **Randomize** - see [Triggers](../Triggers)
 * **Likelihood** - see [Triggers](../Triggers)
 * **Loop Count** - set the number of times the zone will execute a danger when it is triggered.
