@@ -72,6 +72,9 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTarget.JPG"  height="300px">
 
 * **Disposition** - limit the tokens that can be targeted by this zone to a friendly, neutral or hostile.
+* **Exclude if Condition/Effect** - limit the tokens that can be targeted by this zone to those that do not have one of the listed conditions or effects.
+  * Use the exact name of the condition or effect and separate each with a pipe '|'.
+  * Some game systems may not make condition or effect names available within the data as expected.
 * **Actor** - limit the tokens that can be targeted by this zone to those represented by the selected actor.
 * **Choose Location** - if enabled, location will not be chosen randomly in the zone when the zone triggers. Instead, the GM will be prompted to choose the location. See the section below on 'Locations Outside of Zone Boundary'
 * **Skip Elevation Prompt** - if enabled and 'Choose Location' is enabled, this will suppress the prompt to enter an elevation when zone is triggered. The elevation will default to 0.
