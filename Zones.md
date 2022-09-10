@@ -18,6 +18,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
   * This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
 
 ### Zone Dimensions
+> Settings that define the zone width, height and depth dimensions within the scene.
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneDimensions.JPG"  height="350px">
 
 * **Dimensions** - set the start and end pixel locations of the zone within the map. 
@@ -32,6 +33,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
   * Useful for effects such as lava leaping up from the ground (where the lava projective would pass through everything between the ground level and the top of its arc) or lightning striking from above (where lightning would pass through everything between the point of impact and above)
 
 ### Zone Trigger
+> Define what triggers the zone and how many times it executes its danger on trigger.
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTrigger.JPG"  height="300px">
 
 * **Trigger** - see [Triggers](./Triggers)
@@ -47,6 +49,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
   * Random delay is particularly useful if the trigger is looped in order to give a more organic feel to each danger.
 
 ### Zone Source
+> Settings that define the sources for zones. Sources typically represent in concept the cause of the danger effect, such as a boss monster, cannon, or volcano. Some danger parts include configurations that can tie into zone sources.
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneSource2.JPG"  height="300px">
 
 * **Source Area** - optionally associate a placeable on the scene with the zone with the possibility of influence zone behavior.
@@ -70,6 +73,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
   * In or adjacent to source area - the zone dimensions for targeting becomes restricted to only those grid spaces adjacent to or within the source area.
 
 ### Zone Target
+> Settings that control how the zone targets tokens
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTarget2.JPG"  height="300px">
 
 * **Disposition** - limit the tokens that can be targeted by this zone to a friendly, neutral or hostile.
@@ -84,6 +88,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 * **Target Current Combatant** - for combat scoped triggers, have the zone target the current combatant when the zone triggers.
 
 ### Zone Clear
+> Options for clearing existing danger zone created placeables and effects when the zone triggers.
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneClear2.JPG"  height="280px">
 
 * **Replace Lasting Effect** - when this zone triggers, determine what it does with existing Danger Zone lasting effects (i.e. tiles). This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
@@ -97,7 +102,15 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 * **Replace Walls** - similar to 'Replace Lasting Effect', but for walls.
 * **Replace Weather** - similar to 'Replace Lasting Effect', but for weather.
 
+### Zone Extend
+> Add additional zones or dangers that will be interacted with when this zone triggers.
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneExtends.JPG"  height="280px">
 
+* **Zone:** select that scene zone, world zone or danger that is to be interacted with.
+* **Sequencing:** set if the interaction with this extension occurs before the zone triggers, after the zone completes it's trigger workflow, or at the same time the zone triggers. 
+* **Interaction:** choose how the zone interacts with this extension - activates it, deactivates it, toggles activation, or triggers it.
+* **Likelihood:** set a likelihood that must be met for this extension to be interacted within on zone trigger.
+* **Do Once:** if the zone that this zone extends from has multiple loops on trigger, checking this box will ensure that this extension is only interacted with once.
 
 ## Converting a World Zone into a Scene Zone
 A danger can be configured to include a world zone danger part. This makes it so that the danger can be triggered from any scene without it requiring scene configuration. A world zone can be easily copied to a scene for local customization. By right clicking on the world zone's trigger button within the active scene that you want to copy the world zone to, this will pop open a zone form that can be configured and, if submitted, will create a local scene copy of that world zone. 
