@@ -1,4 +1,3 @@
-# Ambient Light Danger Part
 > Adds an ambient light to the targeted area.
 
 ## Basic
