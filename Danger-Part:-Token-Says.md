@@ -1,4 +1,3 @@
-# Token Says Danger Part
 > Makes targeted tokens say something, either audibly or via chat. **(requires Token Says module)**.
 
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/tokenSaysPart2.JPG" height="500">
@@ -18,4 +17,4 @@
   2. **Do not apply to source (if targeted):** saying will not generate from the triggering zone's source actor.
   3. **Apply also to source:** saying comes from the targeted tokens. It also comes from the zone's source actor, even if it isn't targeted.
   4. **Apply to source instead of targets:** saying always comes from the zone's source actor and all targets are ignored.
-* **Delay Start:** delays the token says from generating for the given amount of milliseconds after the danger triggers.
+* **Delay Start:** delays the token says from generating for the given amount of milliseconds after the zone triggers.
