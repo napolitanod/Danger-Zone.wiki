@@ -12,6 +12,9 @@ If installed, lasting effects with a depth that is not 0 will generate as a bett
 ### Dynamic Effects Using Active Effects
 At the current time the active effect on the Zone Type uses the base active effect form. However, if DAE is installed you will gain any benefits from using DAE when the zone type effect is applied to a token.
 
+### Item Piles
+If Item Piles is installed then the Item danger part will include an option to create an item pile that contains the items listed.
+
 ### Kandashi's Fluid Canvas
 This module unlocks the canvas danger part. See that part's wiki page for more detail on how canvas wide effects can be triggered in a danger.
 
