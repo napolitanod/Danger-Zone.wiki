@@ -10,4 +10,5 @@
 
 ***
 
-### [Examples](../wiki/Examples)
+### [Detailed Examples](../wiki/Examples)
+### [Video Tutorials](../wiki/Video-Tutorials)
