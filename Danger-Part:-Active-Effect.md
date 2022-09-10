@@ -10,4 +10,4 @@
   2. **Do not apply to source (if targeted):** prevents the active effect from being added to the triggering zone's source actor.
   3. **Apply also to source:** active effect is added to the targeted tokens. It is also added to the zone's source actor, even if it isn't targeted.
   4. **Apply to source instead of targets:** active effect is added to the zone's source actor and targets are ignored.
-* **Delay Start:** delays the addition of the active effect for the given amount of milliseconds after the danger triggers.
+* **Delay Start:** delays the addition of the active effect for the given amount of milliseconds after the zone triggers.
