@@ -1,4 +1,3 @@
-# Move Tokens Danger Part
 > Moves targeted tokens horizontally, vertically and/or depth-wise on the scene.
 
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/MoveTokensPart.JPG" height="600">
@@ -14,4 +13,4 @@
   3. **Apply also to source:** movement is applied to the targeted tokens. It is also applied to the zone's source actor, even if it isn't targeted.
   4. **Apply to source instead of targets:** movement is applied to the zone's source actor and all targets are ignored.
 * **Move Source to Targeted Area:** if checked, this setting happens regardless of the other movement settings. If the zone has a source actor and that source is on the scene, the token for that source actor will be moved to the targeted location.
-* **Delay Start:** delays the token movement for the given amount of milliseconds after the danger triggers.
+* **Delay Start:** delays the token movement for the given amount of milliseconds after the zone triggers.
