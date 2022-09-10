@@ -7,4 +7,4 @@ See [Kandashi's Fluid Canvas API documentation](https://github.com/kandashi/kand
 * **Intensity:** the numeric intensity level for the effect.
 * **Number of Repeats:** the number of iterations that the effect will generate.
 * **Duration:** the duration in milliseconds that each iteration will run.
-* **Delay Start:** delays the canvas effect for the given amount of milliseconds after the danger triggers.
+* **Delay Start:** delays the canvas effect for the given amount of milliseconds after the zone triggers.
