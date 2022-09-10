@@ -12,3 +12,4 @@
   * **Delete all instances of items from token** deletes all items from the targets that are on the list.
   * **Update items on token** updates the items on each target using the 'Updates' data.
 * **Delay Start:** delays the danger part from generating for the given amount of milliseconds after the zone triggers.
+* **Item Tag:** if Tagger module is installed, this line will display, providing the ability to tag the newly created or updated items.
