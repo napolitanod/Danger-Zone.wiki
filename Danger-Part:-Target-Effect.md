@@ -1,7 +1,6 @@
-# Secondary Effect Danger Part
 > Plays an animated effect within the targeted location beneath any targeted tokens, typically representing an after effect or impact effect that follows the primary effect. **Requires Sequencer module**.
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/secondaryEffectPart3.JPG" height="300">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/targetEffectPart.JPG" height="300">
 
 * **Image or Video:** the file path to the .webm, .png or other image that will display for the effect.
 * **Randomize Wildcard .webm:** check this box to have the returned image randomized based on the file path provided (the file path must make use of at least one wildcard operator). Allows for varying the image displayed for the secondary effect.
