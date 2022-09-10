@@ -47,7 +47,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
   * Random delay is particularly useful if the trigger is looped in order to give a more organic feel to each danger.
 
 ### Zone Source
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneSource.JPG"  height="300px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneSource2.JPG"  height="300px">
 
 * **Source Area** - optionally associate a placeable on the scene with the zone with the possibility of influence zone behavior.
   * No source area defined - there is no source area in this zone.
@@ -58,6 +58,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
   * Grids containing zone created placeables (requires Tagger module) - any space on the canvas that contains a tile, wall or light that was created by the zone is considered part of the source area (define the zone in the dropdown that appears beneath this). World zones are not supported.
   * Grids containing zone created tiles - any space on the canvas that contains a tile that was created by the zone is considered part of the source area (define the zone in the dropdown that appears beneath this). World zones are not supported.
 * **Source Actor** - optionally associate an actor to this zone, making it the source actor. Various danger parts may associate to the source actor in determining how they affect the zone on trigger. The source actor may also impact when and if the zone triggers. Source actors tend to be things like boss monsters, main villains, or lair monsters.
+* **Quantity:** set a minimum and maximum value for how many sources will be involved within a zone trigger. If the number of sources on the scene are greater than the range set, then the sources included in zone danger effects will be randomly selected from the total pool consisting of a number that is randomly generated from between the quantity min and max.
 * **Trigger influence** - 
   * Zone triggers regardless of source - this means source has no influence on the zone trigger.
   * Zone only triggers if source on scene - at least one token related to the source actor must be on the scene or one source area must be on the scene in order for the zone to trigger.
@@ -69,7 +70,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
   * In or adjacent to source area - the zone dimensions for targeting becomes restricted to only those grid spaces adjacent to or within the source area.
 
 ### Zone Target
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTarget.JPG"  height="300px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTarget2.JPG"  height="300px">
 
 * **Disposition** - limit the tokens that can be targeted by this zone to a friendly, neutral or hostile.
 * **Exclude if Condition/Effect** - limit the tokens that can be targeted by this zone to those that do not have one of the listed conditions or effects.
@@ -83,7 +84,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 * **Target Current Combatant** - for combat scoped triggers, have the zone target the current combatant when the zone triggers.
 
 ### Zone Clear
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneClear.JPG"  height="250px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneClear2.JPG"  height="280px">
 
 * **Replace Lasting Effect** - when this zone triggers, determine what it does with existing Danger Zone lasting effects (i.e. tiles). This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
    * Retain Existing Effects - all lasting effects are retained
@@ -92,7 +93,9 @@ Zones are created within scenes. Access the zone form by doing one of the follow
    * Clear Effects Of This Zone - same as above, but only for lasting effects previously created by this zone.
    * Clear All Lasting Effects - clears all lasting effects.
 * **Replace Ambient Light** - similar to 'Replace Lasting Effect', but for the ambient lighting.
+* **Replace Sounds** - similar to 'Replace Lasting Effect', but for sounds.
 * **Replace Walls** - similar to 'Replace Lasting Effect', but for walls.
+* **Replace Weather** - similar to 'Replace Lasting Effect', but for weather.
 
 
 
