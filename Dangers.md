@@ -2,7 +2,7 @@
 Each danger is created using a core form. This form can be further extended by adding danger parts, some of which become available or gain additional functionality by installing modules that Danger Zone integrates with. Below the core form options are discussed:
 
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/dangerFilled3.JPG" height="600">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/danger3.JPG" height="600">
 
 
 > A danger form with some danger parts enabled. Enabled parts have their buttons highlighted in blue. Add or edit parts by clicking on the part button. You can delete a part by hovering over the part and selecting the trash icon.
