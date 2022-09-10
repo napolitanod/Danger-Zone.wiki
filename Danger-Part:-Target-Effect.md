@@ -3,7 +3,7 @@
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/targetEffectPart.JPG" height="450">
 
 * **Image or Video:** the file path to the .webm, .png or other image that will display for the effect.
-* **Randomize Wildcard .webm:** check this box to have the returned image randomized based on the file path provided (the file path must make use of at least one wildcard operator). Allows for varying the image displayed for the secondary effect.
+* **Randomize Wildcard .webm:** check this box to have the returned image randomized based on the file path provided (the file path must make use of at least one wildcard operator). Allows for varying the image displayed for the effect.
 * **Scale:** by default the effect will be scaled according to the scale of the selected file. This allows for it to be scaled larger or smaller.
 * **Random Rotation:** Adds a random rotation to the effect so that it doesn't look the same each time it plays.
 * **Number of Repeats:** the number of times to play the effect (effect will always play once).
