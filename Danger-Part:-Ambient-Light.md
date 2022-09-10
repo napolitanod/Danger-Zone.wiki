@@ -1,7 +1,7 @@
 > Adds an ambient light to the targeted area.
 
 ## Basic
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/AmbientLightPartBasic2.JPG" width="500">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/AmbientLightPartBasic2.JPG" width="350">
 
 * **Post Creation Event:** Executes an additional process after the light is created and after the given delay. There are 2 options:
    1. Turn Light Off: turns the newly created light off.
@@ -10,11 +10,11 @@
 * **Basic Settings:** see Foundry VTT documentation for how the other settings available here impact the light instance.
 
 ## Animation
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/AmbientLightPartAnimation2.JPG" width="500">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/AmbientLightPartAnimation2.JPG" width="350">
 
 * **Animation Settings:** see Foundry VTT documentation for how the settings available here impact the light instance.
 
 ## Advanced
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/AmbientLightPartAdvanced2.JPG" width="500">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/AmbientLightPartAdvanced2.JPG" width="350">
 
 * **Advanced Settings:** see Foundry VTT documentation for how the settings available here impact the light instance.
