@@ -1,4 +1,3 @@
-# Token Effect Danger Part
 > Plays an animated effect on each targeted token. **Requires Sequencer module**.
 
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/tokenEffectPart.JPG" height="300">
@@ -13,4 +12,4 @@
   2. **Do not apply to source (if targeted):** prevents token effect from being added to the triggering zone's source actor.
   3. **Apply also to source:** token effect is applied to the targeted tokens. It is also applied to the zone's source actor, even if it isn't targeted.
   4. **Apply to source instead of targets:** token effect is applied to the zone's source actor and all targets are ignored.
-* **Delay Start:** delays effect generation for the given amount of milliseconds after the danger triggers.
+* **Delay Start:** delays effect generation for the given amount of milliseconds after the zone triggers.
