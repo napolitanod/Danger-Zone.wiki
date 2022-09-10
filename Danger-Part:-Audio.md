@@ -7,4 +7,4 @@
 * **Playlist Name:** if 'Random from Playlist' is enabled, this field captures the world's playlist name. When audio is played the sound will be generated randomly from the playlist.
 * **Sound Volume:** set the volume that the sound will play at.
 * **Duration:** set a maximum duration for the sound to play. A value of 0 will play the sound for its full duration.
-* **Delay Start:** delays the playing of the audio file for the given amount of milliseconds after the danger triggers.
+* **Delay Start:** delays the playing of the audio file for the given amount of milliseconds after the zone triggers.
