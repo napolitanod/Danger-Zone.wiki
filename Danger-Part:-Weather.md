@@ -10,6 +10,3 @@
 * **Tint:** apply a color to the effect.
 * **Duration:** set a duration in milliseconds beyond which time the weather effect will entirely fade out.
 * **Delay Start:** set a time in milliseconds to delay this part from generating on zone trigger.
-
-## FXMaster Integration
-> the weather danger part requires FXMaster, a free module for Foundry VTT.
