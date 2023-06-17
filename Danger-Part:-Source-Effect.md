@@ -1,6 +1,6 @@
 > Plays an animated effect within the source locations, typically representing an initial effect or outflow effect that preceeds the primary or target effect. **Requires Sequencer module**.
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/sourceEffectPart2.JPG" height="450">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/sourceEffectPart2.JPG" height="650">
 
 * **Location:** this defines what is meant by 'source'. The source actor and areas are set up on the zone.
 * **Image or Video:** the file path to the .webm, .png or other image that will display for the effect.
