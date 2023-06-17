@@ -1,10 +1,18 @@
-> Generates Canvas-wide effects. **Requires the module Kandashi's Fluid Canvas.**
+> Generates Canvas-wide effects. **no longer integrates with Kandashi's Fluid Canvas for canvas effects due to that module being unsupported.**
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/CanvasPart2.JPG" height="300">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/CanvasPart3.JPG" height="300">
 
-See [Kandashi's Fluid Canvas API documentation](https://github.com/kandashi/kandashis-fluid-canvas/blob/master/API.md) for an understanding of how these settings will affect the canvas.
-* **Effect Type:** select the canvas effect to generate. Most options available through Kandashi's Fluid Canvas are available here to select.
+**Effect**
+* **Effect Type:** select the canvas effect to generate. Currently only the canvas shake available through Sequencer is an option.
 * **Intensity:** the numeric intensity level for the effect.
-* **Number of Repeats:** the number of iterations that the effect will generate.
+* **Frequency:** the number of iterations that the effect will generate.
 * **Duration:** the duration in milliseconds that each iteration will run.
-* **Delay Start:** delays the canvas effect for the given amount of milliseconds after the zone triggers.
+
+**Pan**
+* **Pan to Targeted Location:** enables panning, which will travel to the targeted location.
+* **Lock View:** locks the canvas view for a period of milliseconds so that users cannot pan or zoom.
+* **Speed:** set the speed of the pan.
+* **Scale:** set the zoom amount.
+
+
+**Delay Start:** delays the canvas effect for the given amount of milliseconds after the zone triggers.
