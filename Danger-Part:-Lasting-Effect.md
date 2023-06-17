@@ -1,6 +1,6 @@
 > Adds a tile to the targeted location.
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/LastingEffectPart3.JPG" height="450">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/LastingEffectPart3.JPG" height="650">
 
 * **Tile Image or Video:** the file path to the .webm, .png or other image that will display in the tile.
 * **Randomize Wildcard Image:** check this box to have the image selected randomized based on the file path provided (the file path must make use of at least one wildcard operator). Allows for varying the image displayed for the lasting effect.
