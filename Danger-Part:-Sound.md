@@ -1,6 +1,6 @@
 > Adds an ambient sound to the scene at the target location.
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/soundPart2.JPG" height="300">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/soundPart2.JPG" height="500">
 
 * **Random from Playlist**: toggle playlist input
 * **Audio Source:** the location in your data where the audio file is located.
