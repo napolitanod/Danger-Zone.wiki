@@ -1,6 +1,6 @@
 > Plays an animated effect within the targeted location. **Requires Sequencer module**.
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/PrimaryEffectPart34.JPG" height="450">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/PrimaryEffectPart4.JPG" height="450">
 
 * **Image or Video:** the file path to the .webm, .png or other image that will display for the effect.
 * **Randomize Wildcard .webm:** check this box to have the returned image randomized based on the file path provided (the file path must make use of at least one wildcard operator). Allows for varying the image displayed for the primary effect.
