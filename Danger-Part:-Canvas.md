@@ -1,6 +1,6 @@
 > Generates Canvas-wide effects. **no longer integrates with Kandashi's Fluid Canvas for canvas effects due to that module being unsupported.**
 
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/CanvasPart3.JPG" height="300">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/CanvasPart3.JPG" height="500">
 
 **Effect**
 * **Effect Type:** select the canvas effect to generate. Currently only the canvas shake available through Sequencer is an option.
