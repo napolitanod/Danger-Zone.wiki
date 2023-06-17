@@ -12,7 +12,7 @@
 * **Source Location:** when source to target is checked, this defines what is meant by 'source'. The source actor and areas are set up on the zone.
 * **Reverse Flow: if 'Source to Target' is selected and this is checked, instead of the effect coming from the source to the target, the effect will instead generate from the target and go to the source.
 * **Override Source (Tag):** (requires Tagger module). When 'Source to Target' is selected, instead of the effect generating from the zone's source actor, define the source using entities on the scene by giving those entities a tag that matches the tag that you put here. Supports one or more sources.
-* **Location Offset:** by default, the center of a effect is positioned in the center of the target location. An offset can be used to adjust the placement from the center position.
+* **Location Offset:** by default, the center of an effect is positioned in the center of the target location. An offset can be used to adjust the placement from the center position.
   * **Offset X/Y and Min/Max:** set if the offset will be in pixels or in percent pixel amount from the center location (percent is calculated using grid distance). Use min and max to set variability in the amount offset - if the numbers differ, than the variation will be random between those 2 numbers. If they match, then the amount will be consistent on each trigger. Supports negative numbers.
   * **Mirror:** Add additional variation by setting a mirror, which sometimes can flip the position of the placement of the effect in relation to center and offset and can sometimes or always mirror the effect.
 * **Delay Start:** delays effect generation for the given amount of milliseconds after the zone triggers.
