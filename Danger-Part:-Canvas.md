@@ -9,7 +9,7 @@
 * **Duration:** the duration in milliseconds that each iteration will run.
 
 **Pan**
-* **Pan to Targeted Location:** enables panning, which will travel to the targeted location.
+* **Pan to Targeted Location:** enables panning, which will move the camera to the targeted location.
 * **Lock View:** locks the canvas view for a period of milliseconds so that users cannot pan or zoom.
 * **Speed:** set the speed of the pan.
 * **Scale:** set the zoom amount.
