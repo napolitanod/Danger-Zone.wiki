@@ -1,4 +1,4 @@
-> Creates new tokens within the center of the targeted area. **(Requires Warp Gate module)**.
+> Creates new tokens within the center of the targeted area. **(Requires Portal module)**.
 
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/tokenSpawnPart2.JPG" height="300">
 
