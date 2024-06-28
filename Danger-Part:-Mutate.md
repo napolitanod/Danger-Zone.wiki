@@ -1,3 +1,5 @@
+**Due to Warpgate module being pulled, this danger part is not currently available in Foundry VTT v12
+
 > Alters targeted tokens to do things like change token or token actor data or add/remove/alter items and active effects. **(Requires Warp Gate module)**.
 > * Note that this part is in beta and as the form is structured it requires you to understand token data structure. See Warpgate documentation for more info on how mutation data is passed into it (https://github.com/trioderegion/warpgate/wiki)
 
