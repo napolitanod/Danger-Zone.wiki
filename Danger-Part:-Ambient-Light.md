@@ -1,7 +1,7 @@
 > Adds an ambient light to the targeted area.
 
 ## Basic
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/AmbientLightPartBasic3.JPG" width="350">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/AmbientLightPartBasic4.JPG" width="350">
 
 * **Post Creation Event:** Executes an additional process after the light is created and after the given delay. There are 2 options:
    1. Turn Light Off: turns the newly created light off.
