@@ -19,7 +19,7 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 
 ### Zone Dimensions
 > Settings that define the zone width, height and depth dimensions within the scene.
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneDimensions1.JPG"  height="350px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneDimensions1.JPG"  height="250px">
 
 * **Associated Zone to Region** - select a region on the scene to associate this zone to that region's dimensions. If no region is selected, the zone will use the scene's dimensions. 
 
@@ -122,6 +122,6 @@ In some cases a zone may target a location outside of the defined boundary dimen
 When this occurs, all effects will generate as normal in that location, however, any effects that target a token will only target those tokens that are located within the zone boundaries.
 
 ### Excluding Locations Inside of Zone Boundary
-Though the initial zone boundary is rectangular, you may exclude portions of the zone interior, such as walls or areas that are not under the effect of any dangers. There are 2 ways to do this:
+You may exclude portions of the zone interior beyond what is possible within a region. There are 2 ways to do this:
 1. Create a drawing in the area that you wish to block and add your 'Block Zone Tag' (from the Danger Zone settings) as that drawing's text label (text can be set to translucent). Note that the full rectangular boundary of the drawing will be used. Irregular drawings are not supported.
 2. Install Tagger module and tag objects in the zone. Objects tagged in such a way will exclude that area from the zone. If lights are tagged, the light's radius is excluded. If tokens are tagged, then the excluded area follows the token. Each segment of a wall must be tagged if you wish to exclude that area where the wall is located.
