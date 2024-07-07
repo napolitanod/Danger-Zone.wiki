@@ -19,12 +19,9 @@ Zones are created within scenes. Access the zone form by doing one of the follow
 
 ### Zone Dimensions
 > Settings that define the zone width, height and depth dimensions within the scene.
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneDimensions.JPG"  height="350px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneDimensions1.JPG"  height="350px">
 
-* **Dimensions** - set the start and end pixel locations of the zone within the map. 
-  * All grid points within the boundaries defined are considered part of the zone. 
-  * Use the picker button to assist in selecting the zone dimensions. Also set the bottom and top range for depth. 
-  * If bottom and top are the same (e.g. if both are set to 0) then the depth is infinite.
+* **Associated Zone to Region** - select a region on the scene to associate this zone to that region's dimensions. If no region is selected, the zone will use the scene's dimensions. 
 
 * **Bleed** - check this box if you want zone types with areas greater than 1 x 1 to exceed the dimensions of the zone when it comes to selecting the location of zone effects. Otherwise, the zone type effects will be constrained to invoke fully within the zone boundaries. 
   * If NOT enabled, for each unit above one that the zone type area extends, the possible number of grid rows or columns that can be selected is reduced by 1. Given that, when bleed is enabled, each grid unit has an equal likelihood chance of being targeted when a zone triggers, not enabling the bleed for zone type areas > 1 will result in squares closer to the center having a higher likelihood of being included in the target area. To illustrate this, think of a chess board where you are placing a post-it note and where the note cannot exceed the edges of the board. Those squares that are located in the corners of the board have only 1 position where the post-it note can cover them, while those closer to the center may be covered with multiple note positions. See the 'Locations Outside of Zone Boundary' section below for more information regarding how bleed impacts zone effects and targeting.
