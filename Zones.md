@@ -1,11 +1,12 @@
-Zones are added to scenes and define how and where the zone influences the scene.
+Zones are added to scenes and define how, when and where a danger is invoked.
 
 ## Configuring the Danger Zone
-Zones are created within scenes. Access the zone form by doing one of the following:
-* In scene configuration form, click the 'Zones' button in the header. This opens a list of zones on the scene.
-* Right click scene name and select 'Configure Zones' from context menu. This opens a list of zones on the scene.
-* Right click a zone button that is displayed on the scene. This will open the form for that zone. Does not work for zones that are grouped under the random button.
-* Note that **world zones** must be configured from within the danger itself. If a world zone is configured from a scene (by right clicking the button for that world zone) you can save a copy of the world zone to the scene with scene specific configurations.
+Zones are created within scenes. Access the zone form by doing any of the following:
+* Select the 'Zones' button in the header on the Scene Configuration form.
+* Right click a scene name from the scene navigation bar and select 'Configure Zones' from context menu. 
+* Right click a zone button that is displayed on the scene. 
+
+Note: Right clicking a **world zone** button (one that is colored yellow) on a scene will create a copied version of that world zone that is unique to the scene. Edits to **world zones** must be done from within the danger itself. 
 
 ### Zone Basics
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneBasics.JPG"  height="250px">
