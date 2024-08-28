@@ -36,10 +36,10 @@ Note: Right clicking a **world zone** button (one that is colored yellow) on a s
 > Define what triggers the zone and how many times it executes its danger on trigger.
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTrigger1.JPG"  height="500px">
 
-* **Events** - see [Events](./Events)
-* **Combatant is in zone** - Displayed for combat event triggers. See [Events](./Events)
-* **Randomize** - see [Events](./Events)
-* **Likelihood** - see [Events](./Events)
+* **Events** - see [Triggers](./Triggers)
+* **Combatant is in zone** - Displayed for combat event triggers. See [Triggers](./Triggers)
+* **Randomize** - see [Triggers](./Triggers)
+* **Likelihood** - see [Triggers](./Triggers)
 * **Loop Count** - set the number of times the zone will execute a danger when it is triggered.
 * **Loop Operation** - configure how each loop is triggered in relation to the trigger 'Delay Start'.
   * **Sequential**: Delay is applied before each trigger in the loop and each triggered effect is waited to complete until the next loop trigger is generated.
