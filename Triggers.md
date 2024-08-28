@@ -8,9 +8,9 @@ Each zone has a trigger defined.
 
 * Manual: a manual event is met when you manually click the zone's trigger button in the top navigation of the scene.
 * Aura: an aura event occurs when a token moves in the zone. With aura events, the moving token is targeted. if 'Target All Tokens in Targeted Area' then all other tokens in the area are also targeted.
-* Movement: triggered by a token moving in the zone, like auras. Unlike auras, the targeting is then done randomly across the entire zone as opposed to specifically targeting the moving token.
-* Combat Start: triggers when combat is initiated on the scene.
-* Combat End: triggers when combat is ended on the scene.
+* Movement: an movement event occurs when a token moves in the zone. Unlike auras, the targeting is then done randomly across the entire zone as opposed to specifically targeting the moving token.
+* Combat Start: event occurs when combat is initiated on the scene.
+* Combat End: event occurs when combat is ended on the scene.
 * Initiative Count (Ties Lose): triggers when the combat passes this count in the initiative (as defined using the Count input beside the trigger dropdown in the zone form). This trigger will execute before any combatant with initiative less than the defined count on the zone and after any combatant with an initiative greater than or equal to that (decimals in combatant initiative are ignored).
 * Initiative Count (Ties Win): triggers when the combat reaches this count in the initiative (as defined using the Count input beside the trigger dropdown in the zone form). This trigger will execute before any combatant with initiative less than or equal to the defined count on the zone and after any combatant with an initiative greater than that (decimals in combatant initiative are ignored).
 * Round Start: triggers with the start of each round, defined by entering a round that has a number greater than the previous round.
