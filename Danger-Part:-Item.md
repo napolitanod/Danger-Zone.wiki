@@ -12,5 +12,10 @@
   * **Delete all instances of items from token** deletes all items on the list from the targets.
   * **Update items on token** updates the items on each target using the 'Updates' data.
 * **Updates** a list of updates that you wish to do to the item that is on the target. This can be existing items or those added by this part. The format is "Item Name": {update object}, where Item Name is replaced by the name of the item from your above list. If more than one item is involved, separate each item update with a comma.
+* **Source:** the source actor is optionally defined on each zone and typically represents a boss monster, monster within the lair, or some other actor that is the main protagonist of the danger zone.
+  1. **No special treatment:** item changes only effect the targeted tokens.
+  2. **Do not apply to source (if targeted):** prevents the item changes from being made to the triggering zone's source actor.
+  3. **Apply also to source:** item changes are made to the targeted tokens and also to the zone's source actor, even if it isn't targeted.
+  4. **Apply to source instead of targets:** item changes only effect the zone's source actor and targets are ignored.
 * **Delay Start:** delays the danger part from generating for the given amount of milliseconds after the zone triggers.
 * **Item Tag:** if Tagger module is installed, this line will display, providing the ability to tag the newly created or updated items.
