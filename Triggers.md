@@ -1,5 +1,5 @@
 ## Zone Trigger
-Each zone has a danger associated with it. The danger defines the size of the target area and the effects. The zone defines if, when and where a danger is triggered. This page talks about the if and the when (aka event) portion of the zone trigger.
+Each zone has a danger associated with it. The danger defines the size of the target area and the effects. The zone defines if, when and where a danger is triggered. This page talks about the if and the when portion of the zone trigger.
 
 ### Determine If and When a Zone Triggers
 There are four factors that determine if and when a zone is triggered.
