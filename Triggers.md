@@ -11,12 +11,12 @@ Each zone has a trigger defined.
 * Movement: an movement event occurs when a token moves in the zone. Unlike auras, the targeting is then done randomly across the entire zone as opposed to specifically targeting the moving token.
 * Combat Start: event occurs when combat is initiated on the scene.
 * Combat End: event occurs when combat is ended on the scene.
-* Initiative Count (Ties Lose): triggers when the combat passes this count in the initiative (as defined using the Count input beside the trigger dropdown in the zone form). This trigger will execute before any combatant with initiative less than the defined count on the zone and after any combatant with an initiative greater than or equal to that (decimals in combatant initiative are ignored).
-* Initiative Count (Ties Win): triggers when the combat reaches this count in the initiative (as defined using the Count input beside the trigger dropdown in the zone form). This trigger will execute before any combatant with initiative less than or equal to the defined count on the zone and after any combatant with an initiative greater than that (decimals in combatant initiative are ignored).
-* Round Start: triggers with the start of each round, defined by entering a round that has a number greater than the previous round.
-* Round End: similar to round start, but does not trigger on round 1 end will trigger before any round start triggers when the round changes.
-* Turn Start: triggers with the start of each turn, defined by entering a turn that has a turn or round number greater than the previous turn or round number.
-* Turn End: similar to turn start, but does not trigger on the first turn of combat and triggers before turn start triggers when a turn changes.
+* Initiative Count (Ties Lose): event occurs when the combat passes this count in the initiative (as defined using the Count input beside the trigger dropdown in the zone form). This trigger will execute before any combatant with initiative less than the defined count on the zone and after any combatant with an initiative greater than or equal to that (decimals in combatant initiative are ignored).
+* Initiative Count (Ties Win): event occurs when the combat reaches this count in the initiative (as defined using the Count input beside the trigger dropdown in the zone form). This event will execute before any combatant with initiative less than or equal to the defined count on the zone and after any combatant with an initiative greater than that (decimals in combatant initiative are ignored).
+* Round Start: event occurs with the start of each round, defined by entering a round that has a number greater than the previous round.
+* Round End: similar to round start, but does not occur on round 1 end will occur before any round start events when the round changes.
+* Turn Start: event occurs with the start of each turn, defined by entering a turn that has a turn or round number greater than the previous turn or round number.
+* Turn End: similar to turn start, but does not occur on the first turn of combat and occurs before turn start event when a turn changes.
 
 #### 2. Was the zone selected (for randomized zones)?
 Some zones can be configured to trigger randomly. Such zones go through the following process, otherwise for non-randomized zones this condition is automatically met.
