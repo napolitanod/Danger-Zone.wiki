@@ -1,4 +1,6 @@
-Zones are added to scenes and define how, when and where a danger is invoked.
+# About
+* Zones are added to scenes and define how, when and where a danger is invoked. 
+* A zones dimensions can either be set to a region's dimensions or to the scene's dimensions. 
 
 ## Configuring the Danger Zone
 Zones are created within scenes. Access the zone form by doing any of the following:
@@ -11,12 +13,11 @@ Note: Right clicking a **world zone** button (one that is colored yellow) on a s
 ### Zone Basics
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneBasics.JPG"  height="250px">
 
-* **Title** - give the zone a title that helps you identify it. 
-  * The title, along with the trigger name, will display on hover over zone buttons that are displayed in the scene navigation.
-* **Danger** - assign the zone to a danger. The danger defines the effects that occur in the zone.
-* **Active** - use this to enabled or disable a zone. Only active zones can trigger. For non-manually triggered zones, this can also be toggled from the scene navigation.
-* **Flavor** - if text is entered here, it will output to chat message when the zone is triggered.  
-  * This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
+* **Title** -the title, along with the zone events, will display on hover over zone buttons.
+* **Danger** - assign the zone to a danger to define what happens when a zone is triggered. See [Dangers](https://github.com/napolitanod/Danger-Zone/wiki/Dangers) for more information on dangers.
+* **Active** - Only active zones can trigger. For non-manually triggered zones, this can also be toggled from the scene navigation.
+* **Flavor** - Outputs this message to chat when the zone is triggered.  
+  * The flavor generates to chat at most once per zone trigger, regardless of the number of loops.
 
 ### Zone Dimensions
 > Settings that define the zone width, height and depth dimensions within the scene.
