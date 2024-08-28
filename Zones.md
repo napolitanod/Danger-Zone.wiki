@@ -23,13 +23,14 @@ Note: Right clicking a **world zone** button (one that is colored yellow) on a s
 > Settings that define the zone width, height and depth dimensions within the scene.
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneDimensions1.JPG"  height="250px">
 
-* **Associated Zone to Region** - select a region on the scene to associate this zone to that region's dimensions. If no region is selected, the zone will use the scene's dimensions. 
-
-* **Bleed** - check this box if you want zone types with areas greater than 1 x 1 to exceed the dimensions of the zone when it comes to selecting the location of zone effects. Otherwise, the zone type effects will be constrained to invoke fully within the zone boundaries. 
-  * If NOT enabled, for each unit above one that the zone type area extends, the possible number of grid rows or columns that can be selected is reduced by 1. Given that, when bleed is enabled, each grid unit has an equal likelihood chance of being targeted when a zone triggers, not enabling the bleed for zone type areas > 1 will result in squares closer to the center having a higher likelihood of being included in the target area. To illustrate this, think of a chess board where you are placing a post-it note and where the note cannot exceed the edges of the board. Those squares that are located in the corners of the board have only 1 position where the post-it note can cover them, while those closer to the center may be covered with multiple note positions. See the 'Locations Outside of Zone Boundary' section below for more information regarding how bleed impacts zone effects and targeting.
-* **Stretch** - affixes the top or bottom location so that danger targeting depth may vary within the other dimension while remaining set in the fixed dimension. 
-  * For example, if 'Descend from Sky' is selected, then only the bottom of the danger within the zone will vary. Tokens at or above that elevation will all be targeted even if the danger itself doesn't have infinite depth.
-  * Useful for effects such as lava leaping up from the ground (where the lava projective would pass through everything between the ground level and the top of its arc) or lightning striking from above (where lightning would pass through everything between the point of impact and above)
+* **Associate Zone to Region** - the zone's dimensions will follow the region's dimensions. If no region is selected, the zone will use the scene's dimensions. 
+* **Bleed** - a zone will only target within the zone dimensions. If set to bleed, for danger's that have dimensions greater than 1x1, a portion of the targeted area may fall outside of the zone dimensions when targeting occurs around the zone edges.
+  * When bleed is enabled, each grid unit has an equal chance of being targeted when a zone triggers. When not enabled, for dangers with grid areas > 1, grids closer to the center will have higher likelihood of being included in the target area.
+* **Stretch** - after the zone targets a specific depth, the stretch setting will extend the overall target depth. Useful for effects such as lightning strikes or lava eruptions, where all tokens in the vertical path of the danger are impacted. 
+  * 'Rise from Ground': All tokens at or below the target depth are also targeted.
+  * 'Rise from Bottom': All tokens at or below the target depth to the bottom of the zone's dimensions are also targeted.
+  * 'Descend from Sky': All tokens at or above the target depth are also targeted.
+  * 'Descend from Top': All tokens at or above the target depth to the top of the zone's dimensions are also targeted.
 
 ### Zone Trigger
 > Define what triggers the zone and how many times it executes its danger on trigger.
