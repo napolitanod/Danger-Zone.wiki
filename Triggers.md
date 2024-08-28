@@ -20,7 +20,7 @@ Each zone has a trigger defined.
 
 #### 2. Was the zone selected (for randomized zones)?
 Some zones can be configured to trigger randomly. Such zones go through the following process, otherwise for non-randomized zones this condition is automatically met.
-     * all active zones that share the same trigger condition are grouped - this occurs before likelihood is assessed.
+     * all active zones that share the same event are grouped - this occurs before likelihood is assessed.
      * one zone is selected at random from this group and becomes the selected zone to trigger. Candidates that carry a greater weight have that proportion higher likelihood of being selected.
 
 #### 3. Was the zone likelihood met? 
