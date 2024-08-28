@@ -34,7 +34,7 @@ Note: Right clicking a **world zone** button (one that is colored yellow) on a s
 
 ### Zone Trigger
 > Define what triggers the zone and how many times it executes its danger on trigger.
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTrigger.JPG"  height="300px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTrigger1.JPG"  height="300px">
 
 * **Trigger** - see [Triggers](./Triggers)
 * **Combatant is in zone** - Displayed for combat event triggers. See [Triggers](./Triggers)
@@ -50,7 +50,7 @@ Note: Right clicking a **world zone** button (one that is colored yellow) on a s
 
 ### Zone Source
 > Settings that define the sources for zones. Sources typically represent in concept the cause of the danger effect, such as a boss monster, cannon, or volcano. Some danger parts include configurations that can tie into zone sources.
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneSource2.JPG"  height="300px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneSource3.JPG"  height="300px">
 
 * **Source Area** - optionally associate a placeable on the scene with the zone with the possibility of influence zone behavior.
   * No source area defined - there is no source area in this zone.
@@ -74,7 +74,7 @@ Note: Right clicking a **world zone** button (one that is colored yellow) on a s
 
 ### Zone Target
 > Settings that control how the zone targets tokens
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTarget2.JPG"  height="300px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneTarget3.JPG"  height="300px">
 
 * **Disposition** - limit the tokens that can be targeted by this zone to a friendly, neutral or hostile.
 * **Exclude if Condition/Effect** - limit the tokens that can be targeted by this zone to those that do not have one of the listed conditions or effects.
@@ -89,7 +89,7 @@ Note: Right clicking a **world zone** button (one that is colored yellow) on a s
 
 ### Zone Clear
 > Options for clearing existing danger zone created placeables and effects when the zone triggers.
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneClear2.JPG"  height="280px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneClear3.JPG"  height="280px">
 
 * **Replace Lasting Effect** - when this zone triggers, determine what it does with existing Danger Zone lasting effects (i.e. tiles). This occurs with the first zone likelihood that succeeds and only once per zone trigger, regardless of the number of loops.
    * Retain Existing Effects - all lasting effects are retained
