@@ -1,5 +1,5 @@
 > Alters targeted tokens to permanently change token or token actor data. **(Requires Portal module)**.
-<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/mutatePart2.JPG" height="width: 250px">
+<img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/mutatePart2.JPG" width="350px">
 
 * **Token:** enter object data for update in key,value pairs (e.g. width: 100, height: 400). 
 * **Actor:** enter object data for update in key,value pairs (e.g. width: 100, height: 400). 
