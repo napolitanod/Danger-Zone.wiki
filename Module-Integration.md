@@ -3,6 +3,9 @@ Danger Zone integrates with a series of other Foundry modules in order to provid
 ### Dynamic Effects Using Active Effects
 At the current time the active effect on the Zone Type uses the base active effect form. However, if DAE is installed you will gain any benefits from using DAE when the zone type effect is applied to a token.
 
+### FXMaster
+Adds additional particle effects from FXMaster to the Weather danger part.
+
 ### Item Piles
 If Item Piles is installed then the Item danger part will include an option to create an item pile that contains the items listed.
 
