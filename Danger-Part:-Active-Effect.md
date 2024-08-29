@@ -10,8 +10,8 @@
 * **Toggle Effects:** toggles between enabled/disabled for each of the effects if they are present on the token.
 * **Delete Effects:** deletes each of the effects if they are present on the token.
 * **Source:** the source actor is optionally defined on each zone and typically represents a boss monster, monster within the lair, or some other actor that is the main protagonist of the danger zone.
-  1. **No special treatment:** active effect is added to the targeted tokens.
-  2. **Do not apply to source (if targeted):** prevents the active effect from being added to the triggering zone's source actor.
-  3. **Apply also to source:** active effect is added to the targeted tokens. It is also added to the zone's source actor, even if it isn't targeted.
-  4. **Apply to source instead of targets:** active effect is added to the zone's source actor and targets are ignored.
+  1. **No special treatment:** active effect changes are made to the targeted tokens.
+  2. **Do not apply to source (if targeted):** prevents the active effect changes from being made to the triggering zone's source actor (if it is targeted).
+  3. **Apply also to source:** active effect changes are made to the targeted tokens and also the zone's source actor, even if it isn't targeted.
+  4. **Apply to source instead of targets:** active effect changes are made to the zone's source actor and targets are ignored.
 * **Delay Start:** delays the addition of the active effect for the given amount of milliseconds after the zone triggers.
