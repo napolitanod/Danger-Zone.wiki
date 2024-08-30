@@ -17,7 +17,7 @@
   3. Generate on fail only: those tokens that failed the save are the ones affected by this part.  If a part is at the scene level (e.g. lasting effect), then this requires at least one failure to be made in order for the danger to be generated.
 
 
-## Token Damage (requires DnD5e game system and midiQol module)
+## Token Damage (requires DnD5e game system)
 > Generate a damage or healing on targeted tokens.
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/tokenInteractionDamage2.JPG" height="400">
 
