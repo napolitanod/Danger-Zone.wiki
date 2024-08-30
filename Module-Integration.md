@@ -9,9 +9,6 @@ Adds additional particle effects from FXMaster to the Weather danger part.
 ### Item Piles
 If Item Piles is installed then the Item danger part will include an option to create an item pile that contains the items listed.
 
-### midiQol
-For dnd5e, Danger Zone integrates with midiQol in order to run the damage workflow associated with the token response token damage part.
-
 ### Monk's Active Tiles
 In the event that the zone type creates a lasting effect, if installed, Monk's Active Tiles actions can be added to that tile. The tile triggers will be set to active, without restriction to token, control or amount of triggers per token, and will trigger on enter 100% of the time. See the wiki page on the lasting effect danger part for more information.
 
