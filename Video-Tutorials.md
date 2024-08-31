@@ -1,4 +1,7 @@
-### Foundry VTT v9
-:biohazard: [Intro example - explosions sound accompanied by screen shaking](https://youtu.be/-n0MFJNj8IM) <br>
-:biohazard: [Combat within a burning structure](https://youtu.be/qArHy50NNgk) <br>
-:biohazard: [Tower Defense: player controlled traps and turn triggered environmental hazards](https://youtu.be/MaDAVqiS7v4) <br>
+### Foundry VTT v2
+:biohazard: [Intro](https://youtu.be/QO1DytuxN3A) 
+* Create a basic danger.
+* Create a zone on a scene and associate it to a danger.
+* Trigger the zone. 
+* Set a zone's dimensions using a region.
+* Explore module Configuration Settings.
