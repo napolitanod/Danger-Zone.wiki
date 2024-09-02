@@ -6,7 +6,7 @@
 * Set a zone's dimensions using a region.
 * Explore module Configuration Settings.
 
-:biohazard: [Fireworks Display on Every Scene] (https://youtu.be/_yVcPaSyvj8)
+:biohazard: [Fireworks Display on Every Scene](https://youtu.be/_yVcPaSyvj8)
 * Make use of the beautiful JB2A fireworks images!
 * Use zone trigger looping to generate a danger multiple times on a single trigger.
 * Use a zone's likelihood to make it so dangers only generate a portion of the time on trigger.
