@@ -2,8 +2,12 @@
 Each zone has a danger associated with it. The danger defines the size of the target area and the effects. The zone defines if, when and where a danger is triggered. This page talks about the if and the when portion of the zone trigger.
 
 ### Determine If and When a Zone Triggers
-There are four factors that determine if and when a zone is triggered.
-#### 1. Did the event occur? 
+There are six factors that determine if and when a zone is triggered.
+
+#### 1. Is scene activated?
+Only zones on an activated scene may be triggered. 
+
+#### 2. Did the event occur? 
 Each zone has a trigger defined.
 
 * Manual: a manual event is met when you manually click the zone's trigger button in the top navigation of the scene.
@@ -18,18 +22,18 @@ Each zone has a trigger defined.
 * Turn Start: event occurs with the start of each turn, defined by entering a turn that has a turn or round number greater than the previous turn or round number.
 * Turn End: similar to turn start, but does not occur on the first turn of combat and occurs before turn start event when a turn changes.
 
-#### 2. Was the zone selected (for randomized zones)?
+#### 3. Was the zone selected (for randomized zones)?
 Some zones can be configured to trigger randomly. Such zones go through the following process, otherwise for non-randomized zones this condition is automatically met.
      * all active zones that share the same event are grouped - this occurs before likelihood is assessed.
      * one zone is selected at random from this group and becomes the selected zone to trigger. Candidates that carry a greater weight have that proportion higher likelihood of being selected.
 
-#### 3. Was the zone likelihood met? 
+#### 4. Was the zone likelihood met? 
 Each zone has a given likelihood. This is the percent chance that the zone will actually trigger if the other conditions are met. If this percent chance is met then this condition is met.
 
-#### 4. Is zone enabled?
+#### 5. Is zone enabled?
 Only active zones can be triggered.
 
-#### 5a. Is combatant in zone?
+#### 6. Is combatant in zone?
 If zone is triggered by a combat event and the zone has the 'Combatant is in zone' setting enabled then the current combatant must be in the zone else it will not trigger.
 
 Assuming all 5 conditions are met, the zone will be triggered. Zones are triggered one at a time in workflow fashion following a trigger condition.
