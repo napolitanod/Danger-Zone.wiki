@@ -4,11 +4,10 @@
 
 ## Configuring the Danger Zone
 Zones are created within scenes. Access the zone form by doing any of the following:
-* Select the 'Zones' button in the header on the Scene Configuration form.
-* Right click a scene name from the scene navigation bar and select 'Configure Zones' from context menu. 
-* Right click a zone button that is displayed on the scene. 
-
-Note: Right clicking a **world zone** button (one that is colored yellow) on a scene will create a copied version of that world zone that is unique to the scene. Edits to **world zones** must be done from within the danger itself. 
+* Select the 'Configure' button in the Danger Zones group of the scene controls.
+* Select 'Configure Zones' from the scene configuration form's header controls. 
+* Right click a zone button that is displayed within the Zone Executor. 
+  * Note: Right clicking a **world zone** button (one that is colored yellow) on the executor will create a copied version of that world zone that is unique to the scene. Edits to **world zones** must be done from within the danger itself. 
 
 ### Zone Basics
 <img src="https://github.com/napolitanod/Danger-Zone/blob/main/.gitImage/r9/zoneBasics.JPG"  height="250px">
